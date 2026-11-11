@@ -1,0 +1,41 @@
+thread_id,project,subject,started_by,start_date,emails,intended_category,situation,tricky_point
+A1,A,Sev 1 defect: duplicate client records after KYC refresh,Rohit Malhotra,2026-11-03,7,needs_decision,"Rohit raises the Sev 1 defect; Ananya and the vendor debate workaround versus fix; Claire worries about client impact. Last email (Ananya, 13 Nov) asks Meera to decide whether go-live on 30 Nov holds or slips, with options laid out.",
+A2,A,Go-live readiness checklist for review,Ananya Iyer,2026-11-10,2,waiting_on_me,Ananya shares the go-live readiness checklist and asks Meera to review and sign off by Wed 18 Nov; follows up once.,
+A3,A,Draft RACI: post-go-live support model,Meera Rao,2026-10-30,5,left_open,Meera sends a draft RACI before leave asking Claire and Vikram to agree. Claire says L1 should sit with Application Support; Vikram says Ops must own L1. No agreement by 13 Nov.,
+A4,A,UAT daily status report,Rohit Malhotra,2026-11-03,6,fyi,"Daily UAT status emails: test execution counts, pass rates, open defects by severity. Information only.",
+A5,A,URGENT: Defect A-213 login page error,Rohit Malhotra,2026-11-05,3,fyi,Rohit flags an urgent login defect; developer fixes it the same day; Rohit confirms retest passed and closes it.,Subject says URGENT but it was resolved during leave
+A6,A,CAB slot for Onboarding Portal go-live,Grace Liu,2026-11-09,2,waiting_on_me,Grace offers a CAB slot on Tue 24 Nov and asks Meera to confirm by Tue 17 Nov or lose it; sends a reminder.,
+A7,A,Ops user training dates,Claire Bennett,2026-11-04,4,fyi,Claire asks to move ops training back a week; Ananya agrees and reschedules; Claire confirms. Meera in CC.,
+A8,A,Hypercare staffing and funding,Vikram Shah,2026-11-09,3,needs_decision,Vikram says hypercare needs two extra support staff for four weeks and asks whose budget pays; Ananya says it is not in the project budget; both ask Meera to decide.,
+A9,A,UAT exit criteria document,Meera Rao,2026-10-28,3,waiting_on_me,"Before leave, Meera asks Rohit for the UAT exit criteria; Rohit sends it on 6 Nov and asks Meera to approve it; follows up on 12 Nov.","Started by Meera, but the ball is now in her court"
+A10,A,"Invitation: Go-live rehearsal, Thu 26 Nov",Ananya Iyer,2026-11-11,1,fyi,Calendar invitation for the go-live rehearsal.,
+B1,B,POC interim results and approach decision,Arjun Nair,2026-11-06,5,needs_decision,Arjun shares interim results: 87% accuracy against a 92% target. Sofia proposes either extending the pilot by six weeks with more training data or switching to a vendor product. Both ask Meera to decide by Mon 23 Nov.,
+B2,B,POC evaluation criteria sign-off,Meera Rao,2026-10-27,4,left_open,"Before leave, Meera circulates evaluation criteria for sign-off. Sofia signs off; Elena (Legal) says she needs more time on the data-use clause and has not replied since.",
+B3,B,Vendor demo: TradeLens AI document checker,Sofia Martins,2026-11-12,1,fyi,Sofia forwards an optional vendor demo invitation for an alternative product.,
+B4,B,Extension of POC test data access,Arjun Nair,2026-11-11,2,needs_decision,Arjun asks Meera to approve extending access to masked production trade data until 31 Dec; current access expires Fri 20 Nov.,
+B5,B,Model risk documentation for POC,Nadia Hussain,2026-11-04,3,fyi,Nadia asks Arjun for model documentation; Arjun sends it; Nadia confirms receipt. Meera only in CC.,Meera only in CC; nothing asked of her
+B6,B,POC weekly update,Arjun Nair,2026-11-02,3,fyi,Weekly progress updates on the POC. Information only.,
+C1,C,Treasury Liquidity Dashboard: estimate concerns,Helen Clarke,2026-11-03,5,waiting_on_me,Helen says 14 months and the cost are too high and asks Meera for a revised estimate with rationale by Fri 20 Nov; Kenji adds context; Helen chases on 12 Nov.,
+C2,C,Steering committee for Liquidity Dashboard,Helen Clarke,2026-11-05,4,needs_decision,Helen wants to chair the steering committee and meet fortnightly instead of monthly. Daniel replies that Meera should propose the governance model when back.,
+C3,C,Architecture options and sizing,Meera Rao,2026-10-26,3,left_open,"Before leave, Meera asks Kenji for architecture options and sizing. Kenji sends two options but says infrastructure costs are still pending from the cloud team.",
+C4,C,"Invitation: Planning workshop, Thu 19 Nov",Priyanka Bose,2026-11-10,1,fyi,Calendar invitation for the planning workshop.,
+C5,C,Budget approval timeline for FY27,Helen Clarke,2026-11-09,2,fyi,Helen asks Raj (Finance) about the budget approval timeline; Raj answers. Meera in CC.,Meera only in CC
+C6,C,Which scope option should I estimate?,Kenji Watanabe,2026-11-10,2,waiting_on_me,Kenji asks Meera whether to re-estimate the full scope or the reduced MVP scope; chases on 13 Nov.,
+D1,D,ISO 20022 migration: weekly status,Lucas Moreau,2026-11-02,4,fyi,Weekly status reports from Payments Tech. Information only.,
+D2,D,Core banking R14 slip: impact on ISO 20022,Lucas Moreau,2026-11-06,4,waiting_on_me,"Lucas reports R14 has slipped two weeks, putting the migration test window at amber. Daniel asks Meera to assess the impact and include it in the programme report.",
+D3,D,R14 dependency for programme board,Meera Rao,2026-10-29,2,left_open,"Before leave, Meera tells Lucas she will raise the R14 dependency at the programme board on 12 Nov. Lucas replies thanks. The board happened while she was away and nobody raised it.",A promise whose date passed during leave
+D4,D,"Payments Tech newsletter, November",Lucas Moreau,2026-11-09,1,fyi,Team newsletter.,
+D5,D,Test environment booking clash,Lucas Moreau,2026-11-04,3,fyi,Lucas and Ananya clash over a shared test environment; they agree a split schedule themselves. Meera in CC.,
+E1,E,Performance test results: 380 TPS vs 500 target,Tom Gallagher,2026-11-05,4,needs_decision,Tom reports 380 TPS against a 500 TPS target. Options: a two-week tuning sprint (moves the date) or a phased target agreed with the business. Tom asks Meera to decide.,
+E2,E,DR failover test window,Tom Gallagher,2026-11-10,2,waiting_on_me,Tom asks Meera to confirm a weekend DR failover window with the business by Wed 18 Nov.,
+E3,E,Resignation of senior developer and replacement,Fatima Zahra,2026-11-04,5,needs_decision,"Fatima says a senior developer resigned, last day Fri 20 Nov. She proposes a replacement with CV attached and asks Meera to approve so onboarding can start. Tom flags the risk to NFR work.",
+E4,E,Knowledge transfer plan for key vendor roles,Meera Rao,2026-10-30,2,left_open,"Before leave, Meera asks Fatima for a knowledge-transfer plan covering all key roles. Fatima says it will come next week; it never arrives.",
+E5,E,Penetration test scheduling,Sam Adeyemi,2026-11-03,3,fyi,Sam proposes pen test dates; Tom confirms; Sam sends the final schedule.,
+E6,E,Sprint 14 review notes,Fatima Zahra,2026-11-06,2,fyi,Sprint review notes and demo summary. Information only.,
+E7,E,Approval needed: access request REQ-48213,IT Service Desk,2026-11-12,1,waiting_on_me,Automated service desk email: access request for the replacement developer needs line manager approval from Meera.,Automated email that still needs her action
+E8,E,Cash Management API: on track update,Fatima Zahra,2026-11-11,2,fyi,Implementation status update: on track. Information only.,
+G1,Programme,Monthly programme report due 18 Nov,Daniel Okafor,2026-11-09,2,waiting_on_me,Daniel asks Meera for an updated RAG status for all five projects for the monthly report due Wed 18 Nov; Priyanka offers to help with the template.,
+G2,Programme,Reminder: RAID log review,Priyanka Bose,2026-11-02,2,fyi,Routine PMO reminders to update the RAID log.,
+G3,Programme,Mandatory training due 30 Nov,HR Learning,2026-11-03,2,fyi,Mandatory training reminders with a deadline.,Has a deadline but no one is waiting on a reply
+G4,Programme,Larkfield Bank town hall and newsletter,Internal Comms,2026-11-05,3,fyi,Company newsletter and town hall announcements.,
+G5,Programme,Automatic reply: Out of office,Claire Bennett,2026-10-30,4,fyi,Out-of-office auto-replies received in response to Meera's own emails sent before leave.,Auto-replies
