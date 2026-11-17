@@ -68,6 +68,7 @@ APIs that let corporate clients connect their systems to the bank for payments a
 | IT Service Desk | Automated tickets | servicedesk@larkfieldbank.example |
 | HR Learning | Mandatory training reminders | learning@larkfieldbank.example |
 | Internal Comms | Newsletters, town halls | comms@larkfieldbank.example |
+| Mark Ellis | Delivery Lead, Brightway Systems (Vendor, A) | mark.ellis@brightway.example|
 
 ## Categories
 
