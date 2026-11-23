@@ -1,8 +1,54 @@
 import csv
 import os
+import json
+from openai import OpenAI
+from dotenv import load_dotenv
 
+
+load_dotenv()
 PLAN_PATH = os.path.join("data", "scenario", "thread_plan.csv")
 SCENARIO_PATH = os.path.join("docs", "scenario.md")
+
+SAMPLE_REPLY = """[
+  {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": [],
+   "date": "2026-11-06T09:30", "subject": "First mail - POC interim results",
+   "body": "Hi Meera, the POC is at 87% against a 92% target."},
+  {"from_name": "Sofia Martins", "from_email": "sofia.martins@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
+   "date": "2026-11-09T10:15", "subject": "Second mail - POC interim results",
+   "body": "Hi Meera, we need your decision by 23 Nov."},
+    {"from_name": "alex Rao", "from_email": "alex.rao@larkfieldbank.example",
+     "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
+     "date": "2026-11-10T14:20", "subject": "Third mail - POC interim results",
+     "body": "Hi Meera, I've reviewed the POC results."}
+]"""
+
+SAMPLE_FENCED = "```json\n" + SAMPLE_REPLY + "\n```"
+SAMPLE_BROKEN = """[
+  {"from_name": "Arjun Nair", "date": "2026-11-06T09:30"}
+  {"from_name": "Sofia Martins", "date": "2026-11-09T10:15"}
+]"""
+SAMPLE_NOT_LIST = """{"from_name": "Arjun Nair", "date": "2026-11-06T09:30"}"""
+
+SAMPLE_BAD_ITEM = """[
+  {"from_name": "Arjun Nair", "date": "2026-11-06T09:30"},
+  "Sorry, I could only write one email."
+]"""
+
+
+api_key = os.environ.get("GROQ_API_KEY")
+if api_key:
+    # Show only the first 4 characters, never the full key
+    print("Key found:", api_key[:4] + "...")
+else:
+    print("Key NOT found. Key should be in the .env file.")
+    raise SystemExit(" Key not available ")
+# Point the OpenAI library at Groq's servers
+client = OpenAI(
+    base_url="https://api.groq.com/openai/v1",
+    api_key=api_key,
+)
 
 
 def load_plan():
@@ -59,11 +105,86 @@ RULES
 """
 
 
+def send_prompt_to_ai(prompt):
+    """Send the prompt to the AI and return the response."""
+    try:
+        response = client.chat.completions.create(
+            model="openai/gpt-oss-120b",
+            temperature=0.4,
+            messages=[
+                {
+                    "role": "system",
+                    "content": "You write realistic business emails and return only valid JSON.",
+                },
+                {"role": "user", "content": prompt},
+            ],
+        )
+        answer = response.choices[0].message.content
+        #  print(f"AI: {answer}\n") temporarily commented out to avoid printing the AI response
+        return answer
+    except Exception as e:
+        raise SystemExit(f"AI call failed: {e}")
+
+
+def parse_emails(reply, thread_id):
+    """Parse the JSON list of emails returned by the AI and return a list of email dicts."""
+    reply = reply.strip()
+
+    if reply.startswith("```"):
+        reply = reply.split("\n", 1)[1]
+        reply = reply.rsplit("```", 1)[0].strip()
+
+    try:
+        emails = json.loads(reply)
+    except json.JSONDecodeError as e:
+        raise SystemExit(
+            f"thread_id={thread_id}: Failed to parse AI response as JSON: {e}"
+        )
+
+    if isinstance(emails, dict):
+        emails = [emails]
+
+    for position, item in enumerate(emails, start=1):
+        if not isinstance(item, dict):
+            raise SystemExit(f"Item {position} is not a email object, {item}.")
+
+    for email in emails:
+        email["thread_id"] = thread_id
+    return emails
+
+
 rows = load_plan()
 scenario = load_scenario()
-
+CALL_AI = False  # Set to False to skip sending the prompt to the AI
 for row in rows:
     if row["thread_id"] == "B1":
         prompt = build_prompt(row, scenario)
-        print(prompt)
+        if CALL_AI:
+            reply = send_prompt_to_ai(prompt)
+        else:
+            #        print(prompt) Temporarily commented out to avoid printing the prompt. Remove the below line when you want to test the AI call.
+            reply = SAMPLE_REPLY  # Use the sample reply for testing
         break
+
+
+parsed_emails = parse_emails(reply, row["thread_id"])
+
+num_emails = len(parsed_emails)
+print(parsed_emails)
+
+for email in parsed_emails:
+    print(f"From: {email['from_name']} <{email['from_email']}>")
+    print(f"To: {', '.join(email['to'])}")
+    if email["cc"]:
+        print(f"Cc: {', '.join(email['cc'])}")
+    print(f"Date: {email['date']}")
+    print(f"Subject: {email['subject']}")
+    print(f"Body:\n{email['body']}\n")
+
+print(f"Number of emails generated: {num_emails}")
+print(f"Originator: {parsed_emails[0]['from_name'] if parsed_emails else 'N/A'}")
+print(f"Date of second email: {parsed_emails[1]['date'] if num_emails > 1 else 'N/A'}")
+print(
+    f"CC list of second email: {', '.join(parsed_emails[1]['cc']) if num_emails > 1 else 'N/A'}"
+)
+print(f"Type of result: {type(parsed_emails)}")
