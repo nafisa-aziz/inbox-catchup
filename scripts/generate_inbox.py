@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 PLAN_PATH = os.path.join("data", "scenario", "thread_plan.csv")
 SCENARIO_PATH = os.path.join("docs", "scenario.md")
+REQUIRED_FIELDS = ["from_name", "from_email", "to", "cc", "date", "subject", "body"]
 
 SAMPLE_REPLY = """[
   {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
@@ -153,6 +154,32 @@ def parse_emails(reply, thread_id):
     return emails
 
 
+def check_emails(emails, row):
+    """Check the emails for the expected number of emails and the expected sender of the first email."""
+
+    findings = []
+
+    # Check 1: count
+    expected = int(row["emails"])
+    if len(emails) != expected:
+        findings.append(f"expected {expected} emails, got {len(emails)}")
+
+    # Check 2: required fields
+
+    for position, email in enumerate(emails, start=1):
+        missing = []
+        for field in REQUIRED_FIELDS:
+            if field not in email:
+                missing.append(field)
+        if missing:
+            findings.append(
+                #  f"thread_id={row['thread_id']}: Email {position} is missing required fields: {', '.join(missing)}"
+                f"Email {position}: is missing required fields: {', '.join(missing)}"
+            )
+
+    return findings
+
+
 rows = load_plan()
 scenario = load_scenario()
 CALL_AI = False  # Set to False to skip sending the prompt to the AI
@@ -170,21 +197,16 @@ for row in rows:
 parsed_emails = parse_emails(reply, row["thread_id"])
 
 num_emails = len(parsed_emails)
-print(parsed_emails)
+checks = check_emails(parsed_emails, row)
 
-for email in parsed_emails:
-    print(f"From: {email['from_name']} <{email['from_email']}>")
-    print(f"To: {', '.join(email['to'])}")
-    if email["cc"]:
-        print(f"Cc: {', '.join(email['cc'])}")
-    print(f"Date: {email['date']}")
-    print(f"Subject: {email['subject']}")
-    print(f"Body:\n{email['body']}\n")
 
-print(f"Number of emails generated: {num_emails}")
-print(f"Originator: {parsed_emails[0]['from_name'] if parsed_emails else 'N/A'}")
-print(f"Date of second email: {parsed_emails[1]['date'] if num_emails > 1 else 'N/A'}")
-print(
-    f"CC list of second email: {', '.join(parsed_emails[1]['cc']) if num_emails > 1 else 'N/A'}"
-)
-print(f"Type of result: {type(parsed_emails)}")
+if checks:
+    print(f"{row['thread_id']}: {len(checks)} problems found")
+    for check in checks:
+        print(f"  - {check}")
+
+else:
+    print(f"{row['thread_id']}: passed")
+    print(f"{len(parsed_emails)} emails")
+    for email in parsed_emails:
+        print(f"  {email['date']} | {email['from_name']:<13} | {email['subject']}")
