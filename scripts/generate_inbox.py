@@ -3,12 +3,21 @@ import os
 import json
 from openai import OpenAI
 from dotenv import load_dotenv
+from datetime import datetime, date
+
 
 
 load_dotenv()
 PLAN_PATH = os.path.join("data", "scenario", "thread_plan.csv")
 SCENARIO_PATH = os.path.join("docs", "scenario.md")
 REQUIRED_FIELDS = ["from_name", "from_email", "to", "cc", "date", "subject", "body"]
+
+RANGE_START = date.fromisoformat("2026-10-21")
+RANGE_END = date.fromisoformat("2026-11-13")
+LEAVE_START = date.fromisoformat("2026-11-02")
+LEAVE_END = date.fromisoformat("2026-11-13")
+MEERA_EMAIL = "meera.rao@larkfieldbank.example"
+
 
 SAMPLE_REPLY = """[
   {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
@@ -35,6 +44,36 @@ SAMPLE_NOT_LIST = """{"from_name": "Arjun Nair", "date": "2026-11-06T09:30"}"""
 SAMPLE_BAD_ITEM = """[
   {"from_name": "Arjun Nair", "date": "2026-11-06T09:30"},
   "Sorry, I could only write one email."
+]"""
+
+SAMPLE_WRONG_TYPES = """[
+  {"from_name": "Sofia Martins", "from_email": "sofia.martins@larkfieldbank.example",
+   "to": "meera.rao@larkfieldbank.example", "cc": [],
+   "date": "2026-11-02T09:30", "subject": "First mail - POC interim results",
+   "body": "Hi Meera, the POC is at 87% against a 92% target."},
+  {"from_name": "Sofia Martins", "from_email": "sofia.martins@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
+   "date": "2026-11-09T10:15", "subject": "Second mail - POC interim results",
+   "body": "Hi Meera, we need your decision by 23 Nov."},
+  {"from_name": "alex Rao", "from_email": "alex.rao@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
+   "date": "2026-11-10T14:20", "subject": "Third mail - POC interim results",
+   "body": "Hi Meera, I've reviewed the POC results."}
+]"""
+
+SAMPLE_BAD_DATES = """[
+  {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": [],
+   "date": "2026-11-07T09:30", "subject": "First mail - POC interim results",
+   "body": "Hi Meera, the POC is at 87% against a 92% target."},
+  {"from_name": "Sofia Martins", "from_email": "sofia.martins@larkfieldbank.example",
+   "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
+   "date": "2026-11-09T21:15", "subject": "Second mail - POC interim results",
+   "body": "Hi Meera, we need your decision by 23 Nov."},
+  {"from_name": "Meera Rao", "from_email": "meera.rao@larkfieldbank.example",
+   "to": ["arjun.nair@larkfieldbank.example"], "cc": [],
+   "date": "2026-11-05T10:00", "subject": "Third mail - POC interim results",
+   "body": "Thanks both, I will review."}
 ]"""
 
 
@@ -153,6 +192,57 @@ def parse_emails(reply, thread_id):
         email["thread_id"] = thread_id
     return emails
 
+def check_dates(emails, row):
+    """Check email dates: valid, in range, weekdays in office hours,
+    no emails from Meera during leave, in order, and starting on the planned day."""
+    findings = []
+    previous = None  # date and time of the previous valid email, for the order check
+
+    for position, email in enumerate(emails, start=1):
+        if "date" not in email:
+            continue  # already reported as a missing field by check_emails
+
+        try:
+            sent = datetime.fromisoformat(email["date"])
+        except (ValueError, TypeError):
+            findings.append(f"email {position}: date '{email['date']}' is not valid")
+            continue
+
+        day = sent.date()
+
+        # Check 6: allowed range
+        if day < RANGE_START or day > RANGE_END:
+            findings.append(f"email {position}: date {day} is outside the allowed range")
+
+        # Check 7a: weekday
+        if sent.weekday() >= 5:  # 5 = Saturday, 6 = Sunday
+            findings.append(f"email {position}: sent on {sent.strftime('%A')}")
+
+        # Check 7b: office hours, 08:00 to 18:59
+        if sent.hour < 8 or sent.hour > 18:
+            findings.append(f"email {position}: sent at {sent.strftime('%H:%M')}, outside office hours")
+
+        # Check 8: nothing from Meera during her leave
+        if email.get("from_email") == MEERA_EMAIL and LEAVE_START <= day <= LEAVE_END:
+            findings.append(f"email {position}: Meera sent an email during her leave")
+
+        # Check 9: in date order
+        if previous is not None and sent < previous:
+            findings.append(f"email {position} is dated before email {position - 1}")
+        previous = sent
+
+    # Check 10: first email on the planned start date
+    if emails and "date" in emails[0]:
+        try:
+            first_day = datetime.fromisoformat(emails[0]["date"]).date()
+            planned = date.fromisoformat(row["start_date"])
+            if first_day != planned:
+                findings.append(f"first email is dated {first_day}, expected {planned}")
+        except (ValueError, TypeError):
+            pass  # an invalid first date was already reported above
+
+    return findings
+
 
 def check_emails(emails, row):
     """Check the emails for the expected number of emails and the expected sender of the first email."""
@@ -177,6 +267,22 @@ def check_emails(emails, row):
                 f"Email {position}: is missing required fields: {', '.join(missing)}"
             )
 
+     # Check 3: 'to' and 'cc' must be lists
+    for position, email in enumerate(emails, start=1):
+        for field in ["to", "cc"]:
+            if field in email and not isinstance(email[field], list):
+                findings.append(f"email {position}: '{field}' is not a list")
+
+    # Check 4: the first email is from the planned sender
+    if emails and "from_name" in emails[0]:
+        if emails[0]["from_name"] != row["started_by"]:
+            findings.append(
+                f"first email is from {emails[0]['from_name']}, expected {row['started_by']}"
+            )
+
+    date_findings = check_dates(emails, row)
+    findings.extend(date_findings)
+
     return findings
 
 
@@ -184,7 +290,7 @@ rows = load_plan()
 scenario = load_scenario()
 CALL_AI = False  # Set to False to skip sending the prompt to the AI
 for row in rows:
-    if row["thread_id"] == "B1":
+    if row["thread_id"] == "B2":
         prompt = build_prompt(row, scenario)
         if CALL_AI:
             reply = send_prompt_to_ai(prompt)
