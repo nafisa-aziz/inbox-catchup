@@ -5,6 +5,10 @@ from openai import OpenAI
 from dotenv import load_dotenv
 from datetime import datetime, date
 
+import uuid
+from datetime import timezone
+from email.message import EmailMessage
+from email.utils import format_datetime, make_msgid
 
 
 load_dotenv()
@@ -18,11 +22,15 @@ LEAVE_START = date.fromisoformat("2026-11-02")
 LEAVE_END = date.fromisoformat("2026-11-13")
 MEERA_EMAIL = "meera.rao@larkfieldbank.example"
 
+RAW_DIR = os.path.join("data", "raw")
+MANIFEST_PATH = os.path.join("data", "scenario", "generated.json")
+MAIL_DOMAIN = "larkfieldbank.example"
+
 
 SAMPLE_REPLY = """[
   {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
    "to": ["meera.rao@larkfieldbank.example"], "cc": [],
-   "date": "2026-11-06T09:30", "subject": "First mail - POC interim results",
+   "date": "2026-11-02T09:30", "subject": "First mail - POC interim results",
    "body": "Hi Meera, the POC is at 87% against a 92% target."},
   {"from_name": "Sofia Martins", "from_email": "sofia.martins@larkfieldbank.example",
    "to": ["meera.rao@larkfieldbank.example"], "cc": ["arjun.nair@larkfieldbank.example"],
@@ -192,6 +200,7 @@ def parse_emails(reply, thread_id):
         email["thread_id"] = thread_id
     return emails
 
+
 def check_dates(emails, row):
     """Check email dates: valid, in range, weekdays in office hours,
     no emails from Meera during leave, in order, and starting on the planned day."""
@@ -212,7 +221,9 @@ def check_dates(emails, row):
 
         # Check 6: allowed range
         if day < RANGE_START or day > RANGE_END:
-            findings.append(f"email {position}: date {day} is outside the allowed range")
+            findings.append(
+                f"email {position}: date {day} is outside the allowed range"
+            )
 
         # Check 7a: weekday
         if sent.weekday() >= 5:  # 5 = Saturday, 6 = Sunday
@@ -220,7 +231,9 @@ def check_dates(emails, row):
 
         # Check 7b: office hours, 08:00 to 18:59
         if sent.hour < 8 or sent.hour > 18:
-            findings.append(f"email {position}: sent at {sent.strftime('%H:%M')}, outside office hours")
+            findings.append(
+                f"email {position}: sent at {sent.strftime('%H:%M')}, outside office hours"
+            )
 
         # Check 8: nothing from Meera during her leave
         if email.get("from_email") == MEERA_EMAIL and LEAVE_START <= day <= LEAVE_END:
@@ -267,7 +280,7 @@ def check_emails(emails, row):
                 f"Email {position}: is missing required fields: {', '.join(missing)}"
             )
 
-     # Check 3: 'to' and 'cc' must be lists
+    # Check 3: 'to' and 'cc' must be lists
     for position, email in enumerate(emails, start=1):
         for field in ["to", "cc"]:
             if field in email and not isinstance(email[field], list):
@@ -286,11 +299,62 @@ def check_emails(emails, row):
     return findings
 
 
+def load_manifest():
+    """Return the record of conversations already saved: {thread_id: [file names]}."""
+    if not os.path.exists(MANIFEST_PATH):
+        return {}
+    with open(MANIFEST_PATH, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_manifest(manifest):
+    """Write the record of saved conversations back to disk."""
+    with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, indent=2, sort_keys=True)
+
+
+def build_message(email_data, message_id, previous_ids):
+    """Turn one email dictionary into a standard email message with linking headers."""
+    msg = EmailMessage()
+    msg["Message-ID"] = message_id
+    msg["From"] = f"{email_data['from_name']} <{email_data['from_email']}>"
+    msg["To"] = ", ".join(email_data["to"])
+    if email_data["cc"]:
+        msg["Cc"] = ", ".join(email_data["cc"])
+    sent = datetime.fromisoformat(email_data["date"]).replace(tzinfo=timezone.utc)
+    msg["Date"] = format_datetime(sent)
+    msg["Subject"] = email_data["subject"]
+    if previous_ids:
+        msg["In-Reply-To"] = previous_ids[-1]
+        msg["References"] = " ".join(previous_ids)
+    msg.set_content(email_data["body"])
+    return msg
+
+
+def save_emails(emails, thread_id):
+    """Save one conversation's emails as .eml files and record them in the manifest."""
+    os.makedirs(RAW_DIR, exist_ok=True)
+    file_names = []
+    previous_ids = []
+    for email_data in emails:
+        message_id = make_msgid(domain=MAIL_DOMAIN)
+        msg = build_message(email_data, message_id, previous_ids)
+        file_name = f"{uuid.uuid4().hex[:12]}.eml"
+        with open(os.path.join(RAW_DIR, file_name), "wb") as f:
+            f.write(msg.as_bytes())
+        file_names.append(file_name)
+        previous_ids.append(message_id)
+    manifest = load_manifest()
+    manifest[thread_id] = file_names
+    save_manifest(manifest)
+    return file_names
+
+
 rows = load_plan()
 scenario = load_scenario()
 CALL_AI = False  # Set to False to skip sending the prompt to the AI
 for row in rows:
-    if row["thread_id"] == "B2":
+    if row["thread_id"] == "B6":
         prompt = build_prompt(row, scenario)
         if CALL_AI:
             reply = send_prompt_to_ai(prompt)
@@ -316,3 +380,5 @@ else:
     print(f"{len(parsed_emails)} emails")
     for email in parsed_emails:
         print(f"  {email['date']} | {email['from_name']:<13} | {email['subject']}")
+    files = save_emails(parsed_emails, row["thread_id"])
+    print(f"Saved {len(files)} files to {RAW_DIR}")
