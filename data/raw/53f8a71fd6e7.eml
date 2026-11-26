@@ -1,0 +1,32 @@
+Message-ID: <179568038245.34128.8425666359565990853@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, meera.rao@larkfieldbank.example
+Date: Thu, 05 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179568038245.34128.6554536250201865684@larkfieldbank.example>
+References: <179568038244.34128.5107193965529816915@larkfieldbank.example>
+ <179568038245.34128.6554536250201865684@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+Brightway have reviewed the defect and can confirm that a fix to the refresh =
+job is feasible. The change involves adding a primary=E2=80=91key check and a=
+ deduplication routine. Our estimate for development, unit testing and integr=
+ation testing is two full days, plus one day for deployment and post=E2=80=91=
+deployment verification.
+
+A workaround =E2=80=93 disabling the refresh job for the final pre=E2=80=91go=
+=E2=80=91live window =E2=80=93 would avoid duplicate creation but would leave=
+ the client master without the latest KYC updates, which is not acceptable fo=
+r production.
+
+If we proceed with the fix, the earliest we could have it in the UAT environm=
+ent is Thursday 13=E2=80=AFNov, with a production cut=E2=80=91over on Friday =
+14=E2=80=AFNov. Please let us know your preferred path.
+
+Regards,
+Mark

@@ -1,0 +1,27 @@
+Message-ID: <179568084636.34128.6912428904582125319@larkfieldbank.example>
+From: Kenji Watanabe <kenji.watanabe@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Wed, 28 Oct 2026 14:15:00 +0000
+Subject: Re: Architecture options and sizing
+In-Reply-To: <179568084635.34128.7349407748564294006@larkfieldbank.example>
+References: <179568084635.34128.7349407748564294006@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Please find attached two high=E2=80=91level architecture options for the Liqu=
+idity Dashboard. Option=E2=80=AF1 is a cloud=E2=80=91native micro=E2=80=91ser=
+vices stack on our private OpenShift platform; Option=E2=80=AF2 is a hybrid a=
+pproach using on=E2=80=91premise data=E2=80=91warehousing with a thin API lay=
+er in the cloud. I have included sizing estimates for compute, storage and ne=
+twork bandwidth for both, as well as a short risk summary.
+
+The infrastructure cost figures are still pending from the cloud procurement =
+team =E2=80=93 they are finalising the pricing model for the required VM type=
+s. I will forward the cost breakdown as soon as I receive it, likely early ne=
+xt week.
+
+Kind regards,
+Kenji

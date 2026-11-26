@@ -1,0 +1,23 @@
+Message-ID: <179568102885.34128.4733712228707650215@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 09:45:00 +0000
+Subject: Re: Test environment booking clash
+In-Reply-To: <179568102885.34128.10118883236393481703@larkfieldbank.example>
+References: <179568102884.34128.9691282433074079603@larkfieldbank.example>
+ <179568102885.34128.10118883236393481703@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+That split schedule looks perfect =E2=80=93 Project A will run its UAT on the=
+ 9th and 10th, and the Payments team will take the 11th to 13th for their tes=
+ts. I=E2=80=99ll update the environment calendar accordingly and inform the P=
+ayments Tech lead. Thanks for the swift resolution; this will keep both progr=
+ammes on track.
+
+Kind regards,
+Lucas

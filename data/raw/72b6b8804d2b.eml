@@ -1,0 +1,23 @@
+Message-ID: <179568096239.34128.1081285927739275548@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: daniel.okafor@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Tue, 10 Nov 2026 14:00:00 +0000
+Subject: Re: Core banking R14 slip: impact on ISO 20022
+In-Reply-To: <179568096239.34128.12514663387813440856@larkfieldbank.example>
+References: <179568096239.34128.9730946555977948751@larkfieldbank.example>
+ <179568096239.34128.12514663387813440856@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Daniel,
+
+Just to add, the testing environment will be available only from 5 Dec, which=
+ further compresses the window for the migration dry=E2=80=91run. If we canno=
+t secure an additional slot, we may need to consider a phased cut=E2=80=91ove=
+r. I=E2=80=99ll keep the risk log updated and can provide more detail once Me=
+era is back.
+
+Regards,
+Lucas

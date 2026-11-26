@@ -1,0 +1,36 @@
+Message-ID: <179568038247.34128.11749463172242513203@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example, mark.ellis@brightway.example
+Date: Fri, 13 Nov 2026 16:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179568038246.34128.14249672508474114024@larkfieldbank.example>
+References: <179568038244.34128.5107193965529816915@larkfieldbank.example>
+ <179568038245.34128.6554536250201865684@larkfieldbank.example>
+ <179568038245.34128.8425666359565990853@larkfieldbank.example>
+ <179568038245.34128.7878203934696747408@larkfieldbank.example>
+ <179568038246.34128.1235707170411625713@larkfieldbank.example>
+ <179568038246.34128.14249672508474114024@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We have three clear options for the KYC refresh defect:
+
+- **Option=E2=80=AFA =E2=80=93 Fix and slip:** Implement Brightway=E2=80=99s =
+code fix, move go=E2=80=91live to 7=E2=80=AFDec, update the support model and=
+ secure additional hyper=E2=80=91care funding.
+- **Option=E2=80=AFB =E2=80=93 Workaround and stay:** Deploy the nightly dupl=
+icate=E2=80=91removal script, retain the 30=E2=80=AFNov go=E2=80=91live, but =
+accept increased monitoring and audit risk.
+- **Option=E2=80=AFC =E2=80=93 Disable refresh (not recommended):** No duplic=
+ates but no KYC updates for two weeks, which would breach compliance.
+
+Could you please confirm which option you would like us to pursue so we can f=
+inalise the CAB agenda and inform the wider team?
+
+Many thanks,
+Ananya

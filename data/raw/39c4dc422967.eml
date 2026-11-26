@@ -1,0 +1,24 @@
+Message-ID: <179568077323.34128.10604706789651498003@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 02 Nov 2026 09:30:00 +0000
+Subject: POC weekly update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning Sofia,
+
+Please find the latest weekly update on the AI Trade Document Checking proof =
+of concept. We have processed an additional 1,200 trade documents this week, =
+bringing the cumulative total to 7,800. The field=E2=80=91level accuracy has =
+improved to 87% overall, with the most notable gains in the letters of credit=
+ module (89%). Remaining gaps are primarily in the free=E2=80=91text fields o=
+f bills of lading. The data=E2=80=91labelling team has added 3,500 new annota=
+ted examples, and the model training pipeline completed overnight without err=
+ors. I will continue to monitor performance and share any significant changes=
+ early next week.
+
+Kind regards,
+Arjun

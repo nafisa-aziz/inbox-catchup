@@ -1,0 +1,21 @@
+Message-ID: <179568137234.34128.3670002094284308373@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Fri, 30 Oct 2026 09:30:00 +0000
+Subject: Re: Corporate Onboarding Portal UAT issue
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Meera,
+
+Thank you for your update on the UAT defect affecting the KYC refresh job. I =
+understand the severity and the impact on our go=E2=80=91live schedule. At th=
+is stage, Client Onboarding Operations would prefer to implement a temporary =
+workaround to avoid duplicate records, while we await a permanent fix from th=
+e development team. Could you please confirm whether this approach is accepta=
+ble to the programme governance, and advise on any additional testing require=
+d before the hypercare period?
+
+Kind regards,
+Claire

@@ -1,0 +1,24 @@
+Message-ID: <179568109632.34128.5454449519556284273@larkfieldbank.example>
+From: Tom Gallagher <tom.gallagher@larkfieldbank.example>
+To: fatima.zahra@corvane.example
+Cc: meera.rao@larkfieldbank.example
+Date: Thu, 05 Nov 2026 10:45:00 +0000
+Subject: Re: Resignation of senior developer and replacement
+In-Reply-To: <179568109631.34128.7398647930764013936@larkfieldbank.example>
+References: <179568109631.34128.7398647930764013936@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Fatima,
+
+Thanks for flagging James' departure. While I understand the need for a swift=
+ replacement, I must highlight that onboarding a new senior developer will im=
+pact our NFR schedule =E2=80=93 the performance testing and DR fail=E2=80=91o=
+ver activities are tightly chained to the current resource plan. Any delay in=
+ granting access could push the 500=E2=80=AFTPS target deadline. Could you co=
+nfirm the expected start date for Sarah so we can assess the risk and adjust =
+the testing timeline accordingly?
+
+Best,
+Tom

@@ -5,6 +5,7 @@ import json
 from openai import OpenAI
 from dotenv import load_dotenv
 
+
 import uuid
 from datetime import timezone
 from email.message import EmailMessage

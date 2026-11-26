@@ -1,0 +1,26 @@
+Message-ID: <179568105144.34128.11672024738332575375@larkfieldbank.example>
+From: Tom Gallagher <tom.gallagher@larkfieldbank.example>
+To: priyanka.bose@larkfieldbank.example
+Cc: daniel.okafor@larkfieldbank.example
+Date: Mon, 09 Nov 2026 11:15:00 +0000
+Subject: Re: Performance test results: 380 TPS vs 500 target
+In-Reply-To: <179568105143.34128.12542369616401666448@larkfieldbank.example>
+References: <179568105143.34128.17409642318624482027@larkfieldbank.example>
+ <179568105143.34128.12542369616401666448@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Priyanka,
+
+A two=E2=80=91week tuning sprint would shift the API go=E2=80=91live from 30=
+=E2=80=AFNov to approximately 14=E2=80=AFDec, affecting downstream integratio=
+n testing and the client onboarding schedule. If we adopt a phased target =E2=
+=80=93 accepting 380=E2=80=AFTPS for the initial release =E2=80=93 the busine=
+ss would need to agree on a mitigation plan for high=E2=80=91volume periods a=
+nd possibly limit transaction bursts. Both options carry risk, but the phased=
+ approach keeps the overall timeline intact. Please let me know how you wish =
+to proceed.
+
+Best,
+Tom

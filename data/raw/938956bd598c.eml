@@ -1,0 +1,24 @@
+Message-ID: <179568074975.34128.3955481121422367445@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: nadia.hussain@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Thu, 05 Nov 2026 14:15:00 +0000
+Subject: Re: Model risk documentation for POC
+In-Reply-To: <179568074973.34128.15337010305812276501@larkfieldbank.example>
+References: <179568074973.34128.15337010305812276501@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nadia,
+
+Please find attached the model risk documentation you requested. The package =
+includes the model description, validation results (87% field=E2=80=91level a=
+ccuracy), underlying assumptions, and a risk register outlining any residual =
+concerns. I have also added a brief summary of the data=E2=80=91set used for =
+training, which should satisfy the legal team=E2=80=99s requirements.
+
+Let me know if you need any further clarification.
+
+Best regards,
+Arjun

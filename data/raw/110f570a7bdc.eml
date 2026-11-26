@@ -1,0 +1,23 @@
+Message-ID: <179568049965.34128.10832539486261252387@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: mark.ellis@brightway.example
+Date: Mon, 09 Nov 2026 14:00:00 +0000
+Subject: Re: URGENT: Defect A-213 login page error
+In-Reply-To: <179568049965.34128.7399649352025969416@larkfieldbank.example>
+References: <179568049965.34128.8233555702343374228@larkfieldbank.example>
+ <179568049965.34128.7399649352025969416@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I have retested the login flow after the patch was applied and can confirm th=
+at the 500 error no longer occurs. All related test scenarios now pass succes=
+sfully, and the defect can be closed. I will update the defect register accor=
+dingly.
+
+Thanks to Mark for the rapid fix.
+
+Rohit
