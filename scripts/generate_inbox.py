@@ -1,9 +1,9 @@
+import time
 import csv
 import os
 import json
 from openai import OpenAI
 from dotenv import load_dotenv
-from datetime import datetime, date
 
 import uuid
 from datetime import timezone
@@ -27,6 +27,9 @@ MEERA_EMAIL = "meera.rao@larkfieldbank.example"
 RAW_DIR = os.path.join("data", "raw")
 MANIFEST_PATH = os.path.join("data", "scenario", "generated.json")
 MAIL_DOMAIN = "larkfieldbank.example"
+
+MAX_ATTEMPTS = 3
+PAUSE_SECONDS = 20  # free tier: about 8,000 tokens per minute
 
 
 SAMPLE_REPLY = """[
@@ -174,7 +177,7 @@ def send_prompt_to_ai(prompt):
         response = client.chat.completions.create(
             model="openai/gpt-oss-120b",
             temperature=0.4,
-            max_tokens=8000,
+            max_tokens=4000,
             reasoning_effort="low",
             messages=[
                 {
@@ -194,7 +197,7 @@ def send_prompt_to_ai(prompt):
         #  print(f"AI: {answer}\n") temporarily commented out to avoid printing the AI response
         return answer
     except Exception as e:
-        raise SystemExit(f"AI call failed: {e}")
+        raise RuntimeError(f"AI call failed: {e}")
 
 
 def parse_emails(reply, thread_id):
@@ -208,7 +211,7 @@ def parse_emails(reply, thread_id):
     try:
         emails = json.loads(reply)
     except json.JSONDecodeError as e:
-        raise SystemExit(
+        raise ValueError(
             f"thread_id={thread_id}: Failed to parse AI response as JSON: {e}"
         )
 
@@ -217,7 +220,7 @@ def parse_emails(reply, thread_id):
 
     for position, item in enumerate(emails, start=1):
         if not isinstance(item, dict):
-            raise SystemExit(f"Item {position} is not a email object, {item}.")
+            raise ValueError(f"Item {position} is not a email object, {item}.")
 
     for email in emails:
         email["thread_id"] = thread_id
@@ -375,29 +378,56 @@ def save_emails(emails, thread_id):
 
 rows = load_plan()
 scenario = load_scenario()
+manifest = load_manifest()
+
+saved = 0
+skipped = 0
+failures = {}
+
+
 CALL_AI = True  # Set to False to skip sending the prompt to the AI
 for row in rows[:3]:
-    prompt = build_prompt(row, scenario)
-    if CALL_AI:
-        print(f"this is prompt {prompt}")
-        reply = send_prompt_to_ai(prompt)
+    thread_id = row["thread_id"]
 
+    if thread_id in manifest:
+        print(f"{thread_id}: already generated, skipping")
+        skipped += 1
+        continue
+
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        prompt = build_prompt(row, scenario)
+
+        try:
+            if CALL_AI:
+                reply = send_prompt_to_ai(prompt)
+            else:
+                reply = SAMPLE_REPLY  # Use the sample reply for testing
+
+            parsed_emails = parse_emails(reply, row["thread_id"])
+            findings = check_emails(parsed_emails, row)
+
+        except (ValueError, RuntimeError) as e:
+            findings = [str(e)]
+
+        if not findings:
+            files = save_emails(parsed_emails, row["thread_id"])
+            print(f"{thread_id}: saved {len(files)} emails (attempt {attempt})")
+            saved += 1
+            if CALL_AI:
+                time.sleep(PAUSE_SECONDS)  # Pause to avoid hitting rate limits
+            break  # exit the retry loop if successful
+
+        print(f"{thread_id}: attempt {attempt} failed")
+        for finding in findings:
+            print(f"  - {finding}")
+        if CALL_AI:
+            time.sleep(PAUSE_SECONDS)  # Pause before retrying
     else:
-        reply = SAMPLE_REPLY  # Use the sample reply for testing
+        print(f"{thread_id}: gave up after {MAX_ATTEMPTS} attempts")
+        failures[thread_id] = findings
 
-    parsed_emails = parse_emails(reply, row["thread_id"])
-    num_emails = len(parsed_emails)
-    checks = check_emails(parsed_emails, row)
-
-    if checks:
-        print(f"{row['thread_id']}: {len(checks)} problems found")
-        for check in checks:
-            print(f"  - {check}")
-
-    else:
-        print(f"{row['thread_id']}: passed")
-        print(f"{len(parsed_emails)} emails")
-        for email in parsed_emails:
-            print(f"  {email['date']} | {email['from_name']:<16} | {email['subject']}")
-        files = save_emails(parsed_emails, row["thread_id"])
-        print(f"Saved {len(files)} files to {RAW_DIR}")
+print(f"\nDone: {saved} saved, {skipped} skipped, {len(failures)} failed")
+for thread_id, findings in failures.items():
+    print(f"Failed: {thread_id}")
+    for finding in findings:
+        print(f"  - {finding}")
