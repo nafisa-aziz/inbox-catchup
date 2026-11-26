@@ -376,8 +376,8 @@ def save_emails(emails, thread_id):
 
 rows = load_plan()
 scenario = load_scenario()
-CALL_AI = False  # Set to False to skip sending the prompt to the AI
-for row in rows[:3]:
+CALL_AI = True  # Set to False to skip sending the prompt to the AI
+for row in rows:
     thread_id = row["thread_id"]
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
@@ -388,11 +388,10 @@ for row in rows[:3]:
                 reply = send_prompt_to_ai(prompt)
             else:
                 reply = SAMPLE_REPLY  # Use the sample reply for testing
-     
-    
+
             parsed_emails = parse_emails(reply, row["thread_id"])
             findings = check_emails(parsed_emails, row)
-            
+
         except (ValueError, RuntimeError) as e:
             findings = [str(e)]
 
@@ -406,6 +405,3 @@ for row in rows[:3]:
             print(f"  - {finding}")
     else:
         print(f"{thread_id}: gave up after {MAX_ATTEMPTS} attempts")
-        
-           
-       
