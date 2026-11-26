@@ -1,0 +1,34 @@
+Message-ID: <179567232809.520.17653496068386542672@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example, mark.ellis@brightway.example
+Date: Fri, 13 Nov 2026 10:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567232809.520.11400559648215149892@larkfieldbank.example>
+References: <179567232803.520.5347694977065993023@larkfieldbank.example>
+ <179567232807.520.13765327553756527861@larkfieldbank.example>
+ <179567232808.520.16596367437866127945@larkfieldbank.example>
+ <179567232808.520.15294187589751852397@larkfieldbank.example>
+ <179567232809.520.1331405020202261719@larkfieldbank.example>
+ <179567232809.520.11400559648215149892@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We have collated the options for the KYC refresh defect:
+
+1. **Full fix** =E2=80=93 2=E2=80=AFdays development + 1=E2=80=AFday UAT free=
+ze, likely moving go=E2=80=91live to early December. Supports the agreed supp=
+ort model and eliminates client=E2=80=91impact risk.
+2. **Workaround** =E2=80=93 1=E2=80=AFday deployment, retains the 30=E2=80=AF=
+Nov go=E2=80=91live, but requires extra L1 monitoring, a post=E2=80=91go=E2=
+=80=91live remediation plan and a client communication strategy.
+
+Could you confirm which path you would like us to take, or if you need furthe=
+r detail before deciding?
+
+Many thanks,
+Ananya

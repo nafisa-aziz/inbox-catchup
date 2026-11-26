@@ -10,6 +10,8 @@ from datetime import timezone
 from email.message import EmailMessage
 from email.utils import format_datetime, make_msgid
 
+from datetime import date, datetime, timedelta, timezone
+
 
 load_dotenv()
 PLAN_PATH = os.path.join("data", "scenario", "thread_plan.csv")
@@ -117,6 +119,17 @@ def load_scenario():
     return text.split("## Categories")[0]
 
 
+def working_days(start_date):
+    """List the weekdays from the start date to the end of the range, e.g. 'Fri 30 Oct, Mon 2 Nov, ...'."""
+    day = date.fromisoformat(start_date)
+    days = []
+    while day <= RANGE_END:
+        if day.weekday() < 5:
+            days.append(day.strftime("%a %d %b"))
+        day = day + timedelta(days=1)
+    return ", ".join(days)
+
+
 def build_prompt(row, scenario):
     """Build the prompt that asks the AI to write one conversation."""
     return f"""You are generating realistic test email conversations for a fictional bank. In the scenario, 'you' refers to Meera Rao. 
@@ -131,6 +144,8 @@ THIS CONVERSATION
 - Number of emails: {row["emails"]}
 - What happens: {row["situation"]}
 - Note: {row["tricky_point"] or "none"}
+- Working days you may use: {working_days(row["start_date"])}
+
 
 RULES
 1. Write exactly {row["emails"]} emails, in date order.
@@ -142,7 +157,7 @@ RULES
 7. Each body is 50 to 150 words, plain text, professional British English, signed with a first name.
 8. The last email leaves the conversation exactly in the state described.
 9. Never mention categories, labels, notes, or that these are test emails.
-10. Emails are sent on weekdays between 08:00 and 19:00.
+10. Use only the working days listed above, between 08:00 and 19:00.
 11. Put Meera in 'to' only when the email is addressed to her; otherwise put her in 'cc' or leave her out, as the situation implies.
 12. Return ONLY a JSON list, no other text, in this format:
 [
@@ -159,6 +174,8 @@ def send_prompt_to_ai(prompt):
         response = client.chat.completions.create(
             model="openai/gpt-oss-120b",
             temperature=0.4,
+            max_tokens=8000,
+            reasoning_effort="low",
             messages=[
                 {
                     "role": "system",
@@ -168,6 +185,12 @@ def send_prompt_to_ai(prompt):
             ],
         )
         answer = response.choices[0].message.content
+        print(
+            "finish_reason:",
+            response.choices[0].finish_reason,
+            "| tokens:",
+            response.usage.completion_tokens,
+        )
         #  print(f"AI: {answer}\n") temporarily commented out to avoid printing the AI response
         return answer
     except Exception as e:
@@ -352,33 +375,29 @@ def save_emails(emails, thread_id):
 
 rows = load_plan()
 scenario = load_scenario()
-CALL_AI = False  # Set to False to skip sending the prompt to the AI
-for row in rows:
-    if row["thread_id"] == "B6":
-        prompt = build_prompt(row, scenario)
-        if CALL_AI:
-            reply = send_prompt_to_ai(prompt)
-        else:
-            #        print(prompt) Temporarily commented out to avoid printing the prompt. Remove the below line when you want to test the AI call.
-            reply = SAMPLE_REPLY  # Use the sample reply for testing
-        break
+CALL_AI = True  # Set to False to skip sending the prompt to the AI
+for row in rows[:3]:
+    prompt = build_prompt(row, scenario)
+    if CALL_AI:
+        print(f"this is prompt {prompt}")
+        reply = send_prompt_to_ai(prompt)
 
+    else:
+        reply = SAMPLE_REPLY  # Use the sample reply for testing
 
-parsed_emails = parse_emails(reply, row["thread_id"])
+    parsed_emails = parse_emails(reply, row["thread_id"])
+    num_emails = len(parsed_emails)
+    checks = check_emails(parsed_emails, row)
 
-num_emails = len(parsed_emails)
-checks = check_emails(parsed_emails, row)
+    if checks:
+        print(f"{row['thread_id']}: {len(checks)} problems found")
+        for check in checks:
+            print(f"  - {check}")
 
-
-if checks:
-    print(f"{row['thread_id']}: {len(checks)} problems found")
-    for check in checks:
-        print(f"  - {check}")
-
-else:
-    print(f"{row['thread_id']}: passed")
-    print(f"{len(parsed_emails)} emails")
-    for email in parsed_emails:
-        print(f"  {email['date']} | {email['from_name']:<13} | {email['subject']}")
-    files = save_emails(parsed_emails, row["thread_id"])
-    print(f"Saved {len(files)} files to {RAW_DIR}")
+    else:
+        print(f"{row['thread_id']}: passed")
+        print(f"{len(parsed_emails)} emails")
+        for email in parsed_emails:
+            print(f"  {email['date']} | {email['from_name']:<16} | {email['subject']}")
+        files = save_emails(parsed_emails, row["thread_id"])
+        print(f"Saved {len(files)} files to {RAW_DIR}")
