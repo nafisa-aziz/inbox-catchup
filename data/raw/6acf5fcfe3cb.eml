@@ -1,0 +1,36 @@
+Message-ID: <179567985089.22616.13907885062820605232@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, mark.ellis@brightway.example,
+ vikram.shah@larkfieldbank.example, rohit.malhotra@larkfieldbank.example
+Date: Fri, 13 Nov 2026 16:20:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567985089.22616.879019615312119038@larkfieldbank.example>
+References: <179567985087.22616.11358884949281074533@larkfieldbank.example>
+ <179567985088.22616.5515202564968780949@larkfieldbank.example>
+ <179567985088.22616.3876566473255869793@larkfieldbank.example>
+ <179567985088.22616.15237830332384056137@larkfieldbank.example>
+ <179567985088.22616.8607049767237886911@larkfieldbank.example>
+ <179567985089.22616.879019615312119038@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We have a decision point on the duplicate=E2=80=91record defect. The two path=
+s are:
+
+- **Option=E2=80=AFA =E2=80=93 Temporary patch:** ready by 7=E2=80=AFNov, kee=
+p the 30=E2=80=AFNov go=E2=80=91live, but requires a post=E2=80=91go=E2=80=91=
+live data clean=E2=80=91up and extra L1 support during hyper=E2=80=91care.
+- **Option=E2=80=AFB =E2=80=93 Full fix:** would push go=E2=80=91live to 7=E2=
+=80=AFDec to allow testing and sign=E2=80=91off, eliminating the risk entirel=
+y.
+
+Claire prefers to avoid any client=E2=80=91impact risk and leans towards Opti=
+on=E2=80=AFB, while the support team can accommodate the patch if required. C=
+ould you please confirm which route we should take?
+
+Many thanks,
+Ananya

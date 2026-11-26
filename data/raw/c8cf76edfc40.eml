@@ -1,0 +1,23 @@
+Message-ID: <179567109406.35480.12534599331778828549@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: vikram.shah@larkfieldbank.example
+Date: Mon, 02 Nov 2026 10:30:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567109406.35480.11430663059209161998@larkfieldbank.example>
+References: <179567109406.35480.11430663059209161998@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Thanks for sending the draft. From an operational risk perspective, the first=
+=E2=80=91line (L1) support should sit with Application Support. They have the=
+ technical expertise to triage duplicate=E2=80=91record issues and can hand o=
+ver to Ops once a root cause is identified. I have marked the relevant cell i=
+n the RACI accordingly. Please let me know if you need any further justificat=
+ion.
+
+Best regards,
+Claire

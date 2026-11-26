@@ -1,0 +1,26 @@
+Message-ID: <179567233389.520.7428783329169123881@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example, claire.bennett@larkfieldbank.example
+Cc: priyanka.bose@larkfieldbank.example
+Date: Tue, 03 Nov 2026 11:15:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567233389.520.798498408161612194@larkfieldbank.example>
+References: <179567233388.520.6892744775640264498@larkfieldbank.example>
+ <179567233389.520.798498408161612194@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera and Claire,
+
+I appreciate Claire=E2=80=99s viewpoint, but I must stress that first=E2=80=
+=91line support should remain with Client Onboarding Operations. Our team int=
+eracts directly with corporate clients and understands the nuances of KYC and=
+ onboarding flows. Shifting L1 to Application Support could introduce delays =
+and increase the number of hand=E2=80=91offs. I suggest we keep L1 with Ops a=
+nd have Application Support act as a second=E2=80=91line tier for technical e=
+scalations.
+
+Happy to discuss further.
+
+Vikram

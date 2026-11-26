@@ -1,0 +1,34 @@
+Message-ID: <179567101946.31600.17384189934923229229@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: mark.ellis@brightway.example, rohit.malhotra@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example,
+ meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 09:45:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567101945.31600.17894457247643399672@larkfieldbank.example>
+References: <179567101939.31600.14908974104063009075@larkfieldbank.example>
+ <179567101943.31600.7734529207274191461@larkfieldbank.example>
+ <179567101944.31600.4545914683451234669@larkfieldbank.example>
+ <179567101945.31600.17894457247643399672@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Mark,
+
+Thank you for outlining the two paths. To summarise, we have:
+
+Option=E2=80=AF1 =E2=80=93 Deploy a patch within two days. This would allow u=
+s to keep the 30=E2=80=AFNov go=E2=80=91live but would leave the underlying l=
+ogic unchanged, requiring a post=E2=80=91go=E2=80=91live data clean=E2=80=91u=
+p and potentially higher support effort.
+Option=E2=80=AF2 =E2=80=93 Implement a full fix over the next week. This woul=
+d resolve the root cause, reduce future risk, and align with Claire=E2=80=99s=
+ preference for data integrity, but would push the go=E2=80=91live to early D=
+ecember (approximately 7=E2=80=AFNov=E2=80=9114=E2=80=AFNov window).
+
+Could you confirm the exact effort and any additional testing windows needed =
+for Option=E2=80=AF2? I will raise this with Meera for a final decision.
+
+Best,
+Ananya

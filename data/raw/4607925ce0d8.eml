@@ -1,0 +1,28 @@
+Message-ID: <179567892769.3216.6046089658121764401@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, mark.ellis@brightway.example
+Date: Fri, 06 Nov 2026 14:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567892769.3216.9800704453628861335@larkfieldbank.example>
+References: <179567892768.3216.8663023061345912991@larkfieldbank.example>
+ <179567892769.3216.9773962622145678098@larkfieldbank.example>
+ <179567892769.3216.9800704453628861335@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+My primary concern is the impact on our corporate clients. Duplicate records =
+could lead to compliance breaches and operational confusion, especially if we=
+ go live on 30=E2=80=AFNov as planned.
+
+If we opt for the hot=E2=80=91fix, we must be confident that no further dupli=
+cates will surface during the final production run. Otherwise, a redesign, th=
+ough longer, would give us the assurance needed for a smooth launch.
+
+Please let us know which route you recommend.
+
+Kind regards,
+Claire

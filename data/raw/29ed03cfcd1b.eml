@@ -1,0 +1,21 @@
+Message-ID: <179560258293.2152.3769792833125203880@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Mon, 02 Nov 2026 09:00:00 +0000
+Subject: POC weekly update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Here's the weekly update on the AI Trade Document Checking POC. Over the past=
+ week we processed 1,200 documents, achieving 87% field=E2=80=91level accurac=
+y, which is five points below our 92% target. The main error clusters are in =
+the beneficiary name and shipment date fields. We've added 200 new annotated =
+samples to the training set, which we expect to improve accuracy by roughly t=
+wo percent next week. No major blockers; awaiting legal sign=E2=80=91off on t=
+he evaluation criteria.
+
+Best,
+Arjun

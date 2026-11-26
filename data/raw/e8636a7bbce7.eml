@@ -1,0 +1,30 @@
+Message-ID: <179567106471.35480.10619547144265277019@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: rohit.malhotra@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example
+Date: Wed, 04 Nov 2026 10:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567106469.35480.9153991230008551889@larkfieldbank.example>
+References: <179567106469.35480.9153991230008551889@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rohit,
+
+Thanks for flagging the issue. The team has reproduced the duplicate=E2=80=91=
+record scenario and confirmed it is a code=E2=80=91level bug in the KYC refre=
+sh job. We have two options on the table:
+
+1. Deploy a quick=E2=80=91turnaround workaround that skips the problematic st=
+ep =E2=80=93 this would allow us to keep the 30=E2=80=AFNov go=E2=80=91live b=
+ut carries a risk of incomplete client data.
+2. Develop a proper fix, which we estimate will take around five working days=
+ to code, test and deploy, meaning the go=E2=80=91live would need to be pushe=
+d back.
+
+Claire and Vikram, could you please share your views on client impact and sup=
+port readiness?
+
+Best,
+Ananya

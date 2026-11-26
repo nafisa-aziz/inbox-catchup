@@ -1,0 +1,31 @@
+Message-ID: <179567985089.22616.879019615312119038@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, mark.ellis@brightway.example,
+ rohit.malhotra@larkfieldbank.example
+Date: Thu, 12 Nov 2026 09:45:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567985088.22616.8607049767237886911@larkfieldbank.example>
+References: <179567985087.22616.11358884949281074533@larkfieldbank.example>
+ <179567985088.22616.5515202564968780949@larkfieldbank.example>
+ <179567985088.22616.3876566473255869793@larkfieldbank.example>
+ <179567985088.22616.15237830332384056137@larkfieldbank.example>
+ <179567985088.22616.8607049767237886911@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+From an Application Support perspective, we can handle a post=E2=80=91go=E2=
+=80=91live clean=E2=80=91up as part of the hyper=E2=80=91care period, but it =
+would require additional staffing and clear escalation procedures. The tempor=
+ary patch would increase the volume of incidents we need to monitor, whereas =
+a full fix would reduce ongoing support load.
+
+If we proceed with the patch, we should allocate an extra L1 analyst for the =
+first two weeks after go=E2=80=91live and ensure a knowledge=E2=80=91transfer=
+ session with Brightway.
+
+Best,
+Vikram

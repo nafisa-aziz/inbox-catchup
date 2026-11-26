@@ -1,0 +1,24 @@
+Message-ID: <179567132323.23104.1915077442245036005@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: rohit.malhotra@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example,
+ mark.ellis@brightway.example
+Date: Wed, 04 Nov 2026 10:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567132321.23104.8709919228316483712@larkfieldbank.example>
+References: <179567132321.23104.8709919228316483712@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rohit,
+
+Thanks for flagging this. The duplicate=E2=80=91record issue stems from the K=
+YC refresh job not handling existing client IDs correctly. We have two option=
+s: (1) implement a quick workaround that filters out duplicates before the jo=
+b runs, or (2) develop a permanent fix to correct the job logic. The workarou=
+nd could be deployed within two days, but it does not address the root cause.=
+ The full fix will need at least a week of development and testing.
+
+Best,
+Ananya

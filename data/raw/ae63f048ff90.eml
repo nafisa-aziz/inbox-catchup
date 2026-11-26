@@ -1,0 +1,32 @@
+Message-ID: <179567106473.35480.9902881171257858644@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Fri, 13 Nov 2026 15:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567106472.35480.14983439513822641590@larkfieldbank.example>
+References: <179567106469.35480.9153991230008551889@larkfieldbank.example>
+ <179567106471.35480.10619547144265277019@larkfieldbank.example>
+ <179567106471.35480.11494597794650149291@larkfieldbank.example>
+ <179567106472.35480.18193531801342339989@larkfieldbank.example>
+ <179567106472.35480.11733493290299767635@larkfieldbank.example>
+ <179567106472.35480.14983439513822641590@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+As a reminder, we need your decision on the go=E2=80=91live schedule for the =
+Corporate Onboarding Portal. The options are:
+
+- Keep the 30=E2=80=AFNov date with a temporary workaround (risk of duplicate=
+ records);
+- Shift to 7=E2=80=AFDec to allow the Brightway patch to be applied and teste=
+d;
+- Shift to 14=E2=80=AFDec for a full fix and additional regression.
+
+Your guidance will enable us to finalise the CAB slot, update the hyper=E2=80=
+=91care staffing and communicate the plan to the business.
+
+Thank you,
+Ananya

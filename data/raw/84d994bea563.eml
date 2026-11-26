@@ -1,0 +1,22 @@
+Message-ID: <179568020176.17328.12176775891571427750@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: vikram.shah@larkfieldbank.example
+Date: Mon, 02 Nov 2026 10:30:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179568020176.17328.8082847721204260763@larkfieldbank.example>
+References: <179568020176.17328.8082847721204260763@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Thanks for sending the draft. From an operational risk perspective, L1 suppor=
+t should sit with Application Support =E2=80=93 they have the technical capab=
+ility to resolve issues quickly and can feed incidents back to Ops for escala=
+tion. I have noted this in the attached comments. Please let me know if you n=
+eed any further clarification.
+
+Best regards,
+Claire

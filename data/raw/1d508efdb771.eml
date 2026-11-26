@@ -1,0 +1,28 @@
+Message-ID: <179567132325.23104.9304343060160904070@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example
+Date: Thu, 12 Nov 2026 15:40:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567132325.23104.2613210597185977137@larkfieldbank.example>
+References: <179567132321.23104.8709919228316483712@larkfieldbank.example>
+ <179567132323.23104.1915077442245036005@larkfieldbank.example>
+ <179567132324.23104.16746969760551919552@larkfieldbank.example>
+ <179567132324.23104.7583670351704145269@larkfieldbank.example>
+ <179567132325.23104.2613210597185977137@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+Just checking that we have a clear decision path before my team finalises the=
+ UAT sign=E2=80=91off. If we go with the workaround, we need to ensure the sc=
+ript is included in the release package and that the test team validates it a=
+gainst a full data set. If we opt for the permanent fix, we must re=E2=80=91r=
+un the full regression suite, which could push the go=E2=80=91live beyond 30=
+=E2=80=AFNov. Could you please capture the decision and any contingencies for=
+ Meera=E2=80=99s review?
+
+Thanks,
+Rohit

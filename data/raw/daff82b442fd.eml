@@ -1,0 +1,32 @@
+Message-ID: <179567132325.23104.2613210597185977137@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: mark.ellis@brightway.example
+Cc: claire.bennett@larkfieldbank.example, rohit.malhotra@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example
+Date: Mon, 09 Nov 2026 09:05:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567132324.23104.7583670351704145269@larkfieldbank.example>
+References: <179567132321.23104.8709919228316483712@larkfieldbank.example>
+ <179567132323.23104.1915077442245036005@larkfieldbank.example>
+ <179567132324.23104.16746969760551919552@larkfieldbank.example>
+ <179567132324.23104.7583670351704145269@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Mark,
+
+Thanks for outlining the two options. To summarise for the wider team:
+
+1. **Workaround** =E2=80=93 data=E2=80=91sanitisation script, deployable in 2=
+=E2=80=AFdays, mitigates the immediate duplicate issue but does not fix the u=
+nderlying job logic.
+2. **Permanent fix** =E2=80=93 code change and full regression testing, estim=
+ated 7=E2=80=AFdays.
+
+Claire, please confirm whether the risk of a temporary fix is acceptable for =
+the 30=E2=80=AFNov go=E2=80=91live, or if we should plan a slip. Vikram, any =
+impact on L1 support readiness?
+
+Best,
+Ananya

@@ -1,0 +1,24 @@
+Message-ID: <179567109407.35480.9587791575171315397@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example
+Date: Tue, 03 Nov 2026 11:00:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567109406.35480.12534599331778828549@larkfieldbank.example>
+References: <179567109406.35480.11430663059209161998@larkfieldbank.example>
+ <179567109406.35480.12534599331778828549@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I appreciate Claire=E2=80=99s view, but from a service=E2=80=91delivery stand=
+point, Client Onboarding Operations must own L1. They are the first point of =
+contact for corporate clients and understand the business impact of duplicate=
+ records. Application Support should be engaged as a second=E2=80=91line esca=
+lation. I have updated the RACI to reflect Ops ownership and would welcome a =
+decision before the go=E2=80=91live window closes.
+
+Kind regards,
+Vikram

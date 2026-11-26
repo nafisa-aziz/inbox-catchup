@@ -1,0 +1,36 @@
+Message-ID: <179567101948.31600.16813421219572041403@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example,
+ mark.ellis@brightway.example, rohit.malhotra@larkfieldbank.example
+Date: Fri, 13 Nov 2026 10:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567101947.31600.10291970750331762184@larkfieldbank.example>
+References: <179567101939.31600.14908974104063009075@larkfieldbank.example>
+ <179567101943.31600.7734529207274191461@larkfieldbank.example>
+ <179567101944.31600.4545914683451234669@larkfieldbank.example>
+ <179567101945.31600.17894457247643399672@larkfieldbank.example>
+ <179567101946.31600.17384189934923229229@larkfieldbank.example>
+ <179567101947.31600.10291970750331762184@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We have a clear decision point regarding the duplicate=E2=80=91record defect.=
+ The two options are:
+
+1. Deploy a quick patch (1=E2=80=91day effort) and keep the 30=E2=80=AFNov go=
+=E2=80=91live, but we will need extra L1 support for post=E2=80=91go=E2=80=91=
+live data reconciliation.
+2. Implement a full fix (7=E2=80=91day effort) which would push the go=E2=80=
+=91live to the week of 21=E2=80=AFNov, ensuring data integrity and reducing f=
+uture support load.
+
+Claire and Vikram have expressed a preference for the full fix, while the ven=
+dor is ready to deliver the patch immediately. Could you please confirm which=
+ route we should take so we can finalise the schedule and resource plan?
+
+Many thanks,
+Ananya

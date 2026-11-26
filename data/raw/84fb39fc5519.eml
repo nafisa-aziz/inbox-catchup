@@ -1,0 +1,26 @@
+Message-ID: <179560529932.24268.17842275217036456137@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: rohit.malhotra@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example
+Date: Wed, 04 Nov 2026 10:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179560529931.24268.17753216196906880001@larkfieldbank.example>
+References: <179560529931.24268.17753216196906880001@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rohit,
+
+Thanks for flagging the issue. We have consulted the vendor and they propose =
+two routes: a quick=E2=80=91fix workaround that blocks the refresh for affect=
+ed records, or a permanent code fix that will require a regression cycle and =
+could push the go=E2=80=91live date. The workaround would allow us to stay on=
+ schedule but carries a risk of incomplete onboarding for a small client set.=
+ The fix would eliminate the defect but may delay the launch by up to a week.=
+ Please let me know which approach you prefer so we can align with the CAB sl=
+ot.
+
+Best,
+Ananya

@@ -1,0 +1,32 @@
+Message-ID: <179560529934.24268.9997228037527704687@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example,
+ mark.ellis@brightway.example
+Date: Fri, 13 Nov 2026 16:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179560529933.24268.5949404541706593656@larkfieldbank.example>
+References: <179560529931.24268.17753216196906880001@larkfieldbank.example>
+ <179560529932.24268.17842275217036456137@larkfieldbank.example>
+ <179560529933.24268.16283181025297410341@larkfieldbank.example>
+ <179560529933.24268.1232942912410163615@larkfieldbank.example>
+ <179560529933.24268.18407870822919212239@larkfieldbank.example>
+ <179560529933.24268.5949404541706593656@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We need your decision on the go=E2=80=91live schedule for the Corporate Onboa=
+rding Portal. The options are:
+- Keep the 30=E2=80=AFNov go=E2=80=91live by applying the vendor hot=E2=80=91=
+fix (2=E2=80=91day delivery, 30=E2=80=91minute downtime) and managing a limit=
+ed client=E2=80=91impact risk.
+- Slip the go=E2=80=91live to the week of 7=E2=80=AFDec to allow a permanent =
+code fix and a full regression test, eliminating the defect entirely.
+Both routes have implications for support staffing, client communication and =
+the CAB slot. Could you please confirm which path you would like us to follow?
+
+Kind regards,
+Ananya

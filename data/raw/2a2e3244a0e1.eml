@@ -1,0 +1,25 @@
+Message-ID: <179567102751.31600.11538813577908068673@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example
+Date: Tue, 03 Nov 2026 10:30:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567102750.31600.15474350298719858413@larkfieldbank.example>
+References: <179567102749.31600.5712513965827698348@larkfieldbank.example>
+ <179567102750.31600.15474350298719858413@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I appreciate Claire=E2=80=99s view, but from a service=E2=80=91delivery stand=
+point the L1 function must remain with Client Onboarding Operations. They are=
+ the first point of contact for corporate clients and understand the business=
+ context of KYC queries. Shifting L1 to Application Support would create a ha=
+nd=E2=80=91over delay and could impact our SLA commitments.
+
+I have updated the RACI to reflect Ops ownership and attached the revised fil=
+e.
+
+Vikram

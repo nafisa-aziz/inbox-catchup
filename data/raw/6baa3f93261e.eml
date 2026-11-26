@@ -1,0 +1,32 @@
+Message-ID: <179560529933.24268.5949404541706593656@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: mark.ellis@brightway.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Thu, 12 Nov 2026 14:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179560529933.24268.18407870822919212239@larkfieldbank.example>
+References: <179560529931.24268.17753216196906880001@larkfieldbank.example>
+ <179560529932.24268.17842275217036456137@larkfieldbank.example>
+ <179560529933.24268.16283181025297410341@larkfieldbank.example>
+ <179560529933.24268.1232942912410163615@larkfieldbank.example>
+ <179560529933.24268.18407870822919212239@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi all,
+
+To recap, we have two viable paths:
+1. Deploy the vendor hot=E2=80=91fix (2=E2=80=91day turnaround, 30=E2=80=91mi=
+nute downtime) and retain the 30=E2=80=AFNov go=E2=80=91live, accepting a sho=
+rt=E2=80=91term risk of residual duplicates.
+2. Implement the full code fix, which will require an additional regression c=
+ycle and push the go=E2=80=91live to the week of 7=E2=80=AFDec.
+Claire, the client impact under the hot=E2=80=91fix is limited but not neglig=
+ible; Vikram, the support model will need adjustment for the regression perio=
+d. Please let me know your preferences so I can seek final approval from Meer=
+a.
+
+Best,
+Ananya

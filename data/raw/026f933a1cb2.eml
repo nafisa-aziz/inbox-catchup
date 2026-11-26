@@ -1,0 +1,26 @@
+Message-ID: <179567892769.3216.9800704453628861335@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example
+Date: Thu, 05 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567892769.3216.9773962622145678098@larkfieldbank.example>
+References: <179567892768.3216.8663023061345912991@larkfieldbank.example>
+ <179567892769.3216.9773962622145678098@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+From Brightway=E2=80=99s perspective, the hot=E2=80=91fix can be delivered wi=
+thin two days and would involve a simple pre=E2=80=91check for existing clien=
+t IDs. However, it does not address the underlying design flaw and could re=
+=E2=80=91appear in future refreshes.
+
+The full redesign would require a week of development and testing, but it wou=
+ld permanently resolve the duplication risk. We are prepared to start immedia=
+tely on either path, subject to your decision.
+
+Best,
+Mark

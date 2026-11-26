@@ -1,0 +1,25 @@
+Message-ID: <179567132324.23104.7583670351704145269@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example
+Date: Fri, 06 Nov 2026 14:20:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567132324.23104.16746969760551919552@larkfieldbank.example>
+References: <179567132321.23104.8709919228316483712@larkfieldbank.example>
+ <179567132323.23104.1915077442245036005@larkfieldbank.example>
+ <179567132324.23104.16746969760551919552@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+From Brightway=E2=80=99s perspective, the quickest path forward is to apply a=
+ data=E2=80=91sanitisation script before the refresh job runs =E2=80=93 this =
+eliminates the duplicates for the upcoming go=E2=80=91live. The script can be=
+ tested and promoted to production within the next 48=E2=80=AFhours. A full c=
+ode change to the refresh job will take longer and will require a regression =
+test cycle. Please let us know which route you prefer.
+
+Kind regards,
+Mark

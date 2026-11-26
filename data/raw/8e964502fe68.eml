@@ -1,0 +1,24 @@
+Message-ID: <179567134116.23104.10250902292733470263@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example
+Date: Tue, 03 Nov 2026 10:30:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567134116.23104.3188981513483579500@larkfieldbank.example>
+References: <179567134116.23104.5167493445171353501@larkfieldbank.example>
+ <179567134116.23104.3188981513483579500@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I appreciate Claire=E2=80=99s input, but from an operational standpoint the m=
+ajority of L1 tickets will be raised by the onboarding team when they encount=
+er system errors or missing fields. It makes sense for Client Onboarding Oper=
+ations to own L1, with Application Support acting as a second=E2=80=91line sp=
+ecialist. This arrangement will give us quicker triage and keep the client ex=
+perience smooth. Please let me know if we can adjust the RACI accordingly.
+
+Regards,
+Vikram

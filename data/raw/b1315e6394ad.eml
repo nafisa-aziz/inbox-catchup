@@ -1,0 +1,26 @@
+Message-ID: <179560529933.24268.16283181025297410341@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179560529932.24268.17842275217036456137@larkfieldbank.example>
+References: <179560529931.24268.17753216196906880001@larkfieldbank.example>
+ <179560529932.24268.17842275217036456137@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+We have investigated the duplicate=E2=80=91record problem and can deliver a h=
+ot=E2=80=91fix patch within two business days. The patch adds the missing uni=
+queness constraint and includes a data=E2=80=91clean=E2=80=91up script for th=
+e current duplicates. This would be a temporary measure to keep the go=E2=80=
+=91live date, after which we will roll out a full code fix in the next releas=
+e cycle. The hot=E2=80=91fix will need a brief downtime window of 30=E2=80=AF=
+minutes for deployment and verification. Please confirm if this aligns with y=
+our risk appetite and the CAB schedule.
+
+Regards,
+Mark

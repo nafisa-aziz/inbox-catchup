@@ -1,0 +1,23 @@
+Message-ID: <179568020177.17328.6500043936560575915@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example
+Date: Tue, 03 Nov 2026 09:15:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179568020176.17328.12176775891571427750@larkfieldbank.example>
+References: <179568020176.17328.8082847721204260763@larkfieldbank.example>
+ <179568020176.17328.12176775891571427750@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I appreciate Claire's input, but I must disagree. The first=E2=80=91line func=
+tion needs to be owned by Client Onboarding Operations because they are the p=
+rimary point of contact for our corporate clients and understand the business=
+ context of any issue. Application Support should provide second=E2=80=91line=
+ expertise. I have added my remarks to the RACI draft.
+
+Kind regards,
+Vikram

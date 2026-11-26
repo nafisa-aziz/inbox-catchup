@@ -1,0 +1,25 @@
+Message-ID: <179567106471.35480.11494597794650149291@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example
+Date: Thu, 05 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567106471.35480.10619547144265277019@larkfieldbank.example>
+References: <179567106469.35480.9153991230008551889@larkfieldbank.example>
+ <179567106471.35480.10619547144265277019@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+I appreciate the quick analysis. From an operations standpoint, a workaround =
+that leaves any client records incomplete is unacceptable =E2=80=93 we could =
+face regulatory scrutiny and client dissatisfaction right at launch. Our pref=
+erence is to have a permanent fix, even if it means a short delay.
+
+If the fix can be delivered and tested within a week, we could consider a mod=
+est go=E2=80=91live shift. Please let me know the realistic timeline.
+
+Regards,
+Claire

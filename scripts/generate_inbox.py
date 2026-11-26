@@ -1,10 +1,9 @@
-import time
 import csv
 import os
 import json
 from openai import OpenAI
 from dotenv import load_dotenv
-
+from datetime import datetime, date
 
 import uuid
 from datetime import timezone
@@ -30,8 +29,6 @@ MANIFEST_PATH = os.path.join("data", "scenario", "generated.json")
 MAIL_DOMAIN = "larkfieldbank.example"
 
 MAX_ATTEMPTS = 3
-PAUSE_SECONDS = 20  # free tier: about 8,000 tokens per minute
-
 
 SAMPLE_REPLY = """[
   {"from_name": "Arjun Nair", "from_email": "arjun.nair@larkfieldbank.example",
@@ -178,7 +175,7 @@ def send_prompt_to_ai(prompt):
         response = client.chat.completions.create(
             model="openai/gpt-oss-120b",
             temperature=0.4,
-            max_tokens=4000,
+            max_tokens=8000,
             reasoning_effort="low",
             messages=[
                 {
@@ -379,21 +376,9 @@ def save_emails(emails, thread_id):
 
 rows = load_plan()
 scenario = load_scenario()
-manifest = load_manifest()
-
-saved = 0
-skipped = 0
-failures = {}
-
-
-CALL_AI = True  # Set to False to skip sending the prompt to the AI
+CALL_AI = False  # Set to False to skip sending the prompt to the AI
 for row in rows[:3]:
     thread_id = row["thread_id"]
-
-    if thread_id in manifest:
-        print(f"{thread_id}: already generated, skipping")
-        skipped += 1
-        continue
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
         prompt = build_prompt(row, scenario)
@@ -403,32 +388,24 @@ for row in rows[:3]:
                 reply = send_prompt_to_ai(prompt)
             else:
                 reply = SAMPLE_REPLY  # Use the sample reply for testing
-
+     
+    
             parsed_emails = parse_emails(reply, row["thread_id"])
             findings = check_emails(parsed_emails, row)
-
+            
         except (ValueError, RuntimeError) as e:
             findings = [str(e)]
 
         if not findings:
             files = save_emails(parsed_emails, row["thread_id"])
             print(f"{thread_id}: saved {len(files)} emails (attempt {attempt})")
-            saved += 1
-            if CALL_AI:
-                time.sleep(PAUSE_SECONDS)  # Pause to avoid hitting rate limits
             break  # exit the retry loop if successful
 
         print(f"{thread_id}: attempt {attempt} failed")
         for finding in findings:
             print(f"  - {finding}")
-        if CALL_AI:
-            time.sleep(PAUSE_SECONDS)  # Pause before retrying
     else:
         print(f"{thread_id}: gave up after {MAX_ATTEMPTS} attempts")
-        failures[thread_id] = findings
-
-print(f"\nDone: {saved} saved, {skipped} skipped, {len(failures)} failed")
-for thread_id, findings in failures.items():
-    print(f"Failed: {thread_id}")
-    for finding in findings:
-        print(f"  - {finding}")
+        
+           
+       

@@ -1,0 +1,31 @@
+Message-ID: <179567101944.31600.4545914683451234669@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example
+Date: Thu, 05 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179567101943.31600.7734529207274191461@larkfieldbank.example>
+References: <179567101939.31600.14908974104063009075@larkfieldbank.example>
+ <179567101943.31600.7734529207274191461@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+Brightway have reviewed the defect and can confirm that a quick=E2=80=91fix p=
+atch could be produced within two days, but it would only address the immedia=
+te duplicate=E2=80=91creation symptom. A full remediation of the refresh job =
+would take roughly one week of development and testing, given the downstream =
+integrations.
+
+From a risk perspective, the patch would leave the underlying logic unchanged=
+, meaning the issue could re=E2=80=91appear under different data conditions. =
+The full fix eliminates that risk but impacts the go=E2=80=91live schedule.
+
+We are prepared to deliver the patch immediately if that is the preferred rou=
+te, and we can start the full fix in parallel should you decide to extend the=
+ timeline.
+
+Kind regards,
+Mark

@@ -1,0 +1,25 @@
+Message-ID: <179567896748.3216.916182588202436727@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: vikram.shah@larkfieldbank.example
+Date: Fri, 06 Nov 2026 09:45:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179567896747.3216.12444925864732808669@larkfieldbank.example>
+References: <179567896747.3216.7709419190665745571@larkfieldbank.example>
+ <179567896747.3216.2992414009640977844@larkfieldbank.example>
+ <179567896747.3216.12444925864732808669@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Following up on my earlier note, I still believe Application Support should c=
+arry the L1 responsibility. Our team can provide the necessary monitoring and=
+ rapid remediation, which is essential given the upcoming go=E2=80=91live dat=
+e. If Ops remains L1, we risk a gap in technical coverage. Could we perhaps a=
+gree on a joint L1 model, or should we schedule a brief meeting after your re=
+turn to resolve this?
+
+Regards,
+Claire

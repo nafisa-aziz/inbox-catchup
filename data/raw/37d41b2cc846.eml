@@ -1,0 +1,26 @@
+Message-ID: <179560261828.30460.3378318518780672553@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 14:15:00 +0000
+Subject: Re: POC weekly update
+In-Reply-To: <179560261828.30460.18135845522408459717@larkfieldbank.example>
+References: <179560261827.30460.269214174718337746@larkfieldbank.example>
+ <179560261828.30460.18135845522408459717@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sofia,
+
+Following up on my previous email, I have attached the confusion matrix and a=
+ short summary of the most common false=E2=80=91positive patterns we observed=
+ in the LC module. Regarding the legal addendum, Elena has confirmed that the=
+ data=E2=80=91source description meets the compliance checklist, and we expec=
+t her sign=E2=80=91off by 9=E2=80=AFNov. The next training iteration will inc=
+orporate the additional 500 samples, aiming to lift overall accuracy to at le=
+ast 90% before the decision deadline on 23=E2=80=AFNov. Please advise if any =
+further documentation is required.
+
+Kind regards,
+Arjun

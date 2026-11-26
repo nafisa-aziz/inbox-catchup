@@ -1,0 +1,21 @@
+Message-ID: <179560261827.30460.269214174718337746@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 02 Nov 2026 09:00:00 +0000
+Subject: POC weekly update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sofia,
+
+Please find the weekly POC update below. We have processed 1,200 trade docume=
+nts this week, achieving 87% field=E2=80=91level accuracy, which is 5 percent=
+age points below our 92% target. The model=E2=80=99s precision has improved f=
+or LC clauses after the latest training set, but recall on BL data remains lo=
+wer. We plan to incorporate an additional 500 annotated samples before the ne=
+xt evaluation on 23=E2=80=AFNov. No blockers at present.
+
+Regards,
+Arjun
