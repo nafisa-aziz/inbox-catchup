@@ -1,0 +1,30 @@
+Message-ID: <179573958811.20420.3634513974020353643@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 09:14:00 +0000
+Subject: UAT daily status report
+In-Reply-To: <179573958809.20420.546894426717907580@larkfieldbank.example>
+References: <179573958805.20420.6581577815628356234@larkfieldbank.example>
+ <179573958807.20420.10296624902468275818@larkfieldbank.example>
+ <179573958808.20420.14501947290154334501@larkfieldbank.example>
+ <179573958809.20420.546894426717907580@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning Ananya,
+
+Monday 9 November UAT update:
+- Tests run today: 122 (total 595)
+- Passed: 106 (86.9%)
+- Failed: 16 (13.1%)
+- Open defects: Severity 1 =E2=80=93 2, Severity 2 =E2=80=93 9, Severity 3 =
+=E2=80=93 6
+The permanent fix for the duplicate=E2=80=91record issue is in code review; w=
+e expect a build by later this week. No new high=E2=80=91severity defects hav=
+e been logged. The team remains on track to meet the go=E2=80=91live target o=
+f 30 November.
+
+Best,
+Rohit

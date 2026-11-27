@@ -1,0 +1,33 @@
+Message-ID: <179573954171.20420.8955324693321023781@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example, mark.ellis@brightway.example
+Date: Fri, 13 Nov 2026 13:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954170.20420.5418609391563378643@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+ <179573954166.20420.8441233515951302285@larkfieldbank.example>
+ <179573954167.20420.12096899363493293407@larkfieldbank.example>
+ <179573954168.20420.15577084639983136284@larkfieldbank.example>
+ <179573954169.20420.18352538979010157575@larkfieldbank.example>
+ <179573954170.20420.5418609391563378643@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We need your final decision to proceed. The options are:
+
+- **Maintain 30=E2=80=AFNov go=E2=80=91live** with the overnight de=E2=80=91d=
+uplication script (requires additional L1 monitoring and carries residual ris=
+k).
+- **Delay go=E2=80=91live to early December** to implement the full code fix,=
+ run regression testing and update hyper=E2=80=91care staffing.
+
+Please let us know which path you prefer so we can align the CAB slot and upd=
+ate the readiness checklist.
+
+Kind regards,
+Ananya

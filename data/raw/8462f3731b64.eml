@@ -1,0 +1,31 @@
+Message-ID: <179573958812.20420.9455498011697137051@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Tue, 10 Nov 2026 09:11:00 +0000
+Subject: UAT daily status report
+In-Reply-To: <179573958811.20420.3634513974020353643@larkfieldbank.example>
+References: <179573958805.20420.6581577815628356234@larkfieldbank.example>
+ <179573958807.20420.10296624902468275818@larkfieldbank.example>
+ <179573958808.20420.14501947290154334501@larkfieldbank.example>
+ <179573958809.20420.546894426717907580@larkfieldbank.example>
+ <179573958811.20420.3634513974020353643@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning Ananya,
+
+Tuesday 10 November UAT figures:
+- Tests executed today: 118 (total 713)
+- Passed: 101 (85.6%)
+- Failed: 17 (14.4%)
+- Open defects: Severity 1 =E2=80=93 2, Severity 2 =E2=80=93 9, Severity 3 =
+=E2=80=93 7
+The duplicate=E2=80=91record fix has been merged and is being validated in a =
+smoke test this afternoon. All other open defects are scheduled for resolutio=
+n before the final regression run next week. No change to the hyper=E2=80=91c=
+are staffing plan is required at this stage.
+
+Regards,
+Rohit

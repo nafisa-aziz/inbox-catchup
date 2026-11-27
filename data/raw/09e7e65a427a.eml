@@ -1,0 +1,25 @@
+Message-ID: <179573968898.20420.12747904132239262248@larkfieldbank.example>
+From: Sofia Martins <sofia.martins@larkfieldbank.example>
+To: arjun.nair@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 09:30:00 +0000
+Subject: Re: POC interim results and approach decision
+In-Reply-To: <179573968894.20420.10957803417769734482@larkfieldbank.example>
+References: <179573968894.20420.10957803417769734482@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Arjun,
+
+Thanks for the update. Given the 87% accuracy, we have two possible routes fo=
+rward. Option 1 is to extend the pilot by six weeks and feed the model with a=
+dditional labelled training data, particularly focusing on the handwritten se=
+ctions. Option 2 is to evaluate a commercial vendor product that already meet=
+s the 92% benchmark.
+
+Both options have resource implications, so I would appreciate a decision fro=
+m Meera by Monday 23=E2=80=AFNov so we can align the budget and timelines.
+
+Kind regards,
+Sofia

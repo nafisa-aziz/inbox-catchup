@@ -1,0 +1,25 @@
+Message-ID: <179573979340.20420.7073027420575020874@larkfieldbank.example>
+From: Kenji Watanabe <kenji.watanabe@larkfieldbank.example>
+To: helen.clarke@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 11:00:00 +0000
+Subject: Re: Treasury Liquidity Dashboard: estimate concerns
+In-Reply-To: <179573979339.20420.18209942448784111914@larkfieldbank.example>
+References: <179573979339.20420.14345523527362461612@larkfieldbank.example>
+ <179573979339.20420.18209942448784111914@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Helen,
+
+Following our earlier exchange, I have refined the effort estimates for the d=
+ata=E2=80=91modeling and API integration work=E2=80=91streams, which together=
+ account for a significant portion of the timeline. By adopting a cloud=E2=80=
+=91native data lake rather than an on=E2=80=91prem solution, we could shave r=
+oughly two weeks off the schedule, though this would introduce a modest incre=
+ase in infrastructure cost. I have updated the attached spreadsheet with thes=
+e alternatives for your review.
+
+Kind regards,
+Kenji

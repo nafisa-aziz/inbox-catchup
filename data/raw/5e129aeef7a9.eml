@@ -1,0 +1,26 @@
+Message-ID: <179573956283.20420.6994024463543920609@larkfieldbank.example>
+From: Priyanka Bose <priyanka.bose@larkfieldbank.example>
+To: claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 11:00:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179573956283.20420.16051008599874666102@larkfieldbank.example>
+References: <179573956281.20420.9425463934647175625@larkfieldbank.example>
+ <179573956283.20420.1645147169860633676@larkfieldbank.example>
+ <179573956283.20420.16051008599874666102@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Claire and Vikram,
+
+Following the two perspectives shared, I suggest we adopt a hybrid L1 model f=
+or the first two weeks of hyper=E2=80=91care. Ops can own L1 for client=E2=80=
+=91facing incidents, while Application Support takes L1 for any technical KYC=
+=E2=80=91refresh failures. After the initial period we can review ticket volu=
+mes and decide on a single owner. Please let me know if this approach works f=
+or you, so I can update the RACI and circulate the final version before the C=
+AB slot on 12=E2=80=AFNov.
+
+Kind regards,
+Priyanka

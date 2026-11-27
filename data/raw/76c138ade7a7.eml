@@ -1,0 +1,24 @@
+Message-ID: <179573977185.20420.3740335118655963843@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 11:20:00 +0000
+Subject: Re: Re: POC weekly update
+In-Reply-To: <179573977184.20420.10340825404846062850@larkfieldbank.example>
+References: <179573977184.20420.17645764021008212520@larkfieldbank.example>
+ <179573977184.20420.10340825404846062850@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sofia,
+
+We will focus on three actions over the next week: (1) ingesting an additiona=
+l 5=E2=80=AFk historical LCs to enrich the training set; (2) applying targete=
+d feature engineering on document layout cues; and (3) running a grid=E2=80=
+=91search for optimal hyper=E2=80=91parameters. If all goes well, we expect a=
+ccuracy to rise to around 90% by the end of the week, with a final validation=
+ run scheduled for 13=E2=80=AFNov. I=E2=80=99ll keep you posted.
+
+Regards,
+Arjun

@@ -1,0 +1,25 @@
+Message-ID: <179573954167.20420.12096899363493293407@larkfieldbank.example>
+From: Mark Ellis <mark.ellis@brightway.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example, rohit.malhotra@larkfieldbank.example,
+ claire.bennett@larkfieldbank.example, vikram.shah@larkfieldbank.example
+Date: Thu, 05 Nov 2026 11:30:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954166.20420.8441233515951302285@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+ <179573954166.20420.8441233515951302285@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+We have investigated the duplicate=E2=80=91record symptom and identified a ra=
+ce condition in the refresh job. A fix will require a code change, unit=E2=80=
+=91test update and a full regression run =E2=80=93 roughly five business days=
+. As a temporary measure we can deploy a de=E2=80=91duplication script that r=
+uns after each refresh; this would mitigate client impact but adds operationa=
+l overhead. Please let us know which path you prefer so we can plan resources.
+
+Regards,
+Mark

@@ -1,0 +1,21 @@
+Message-ID: <179573988055.20420.18056288988814526867@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: daniel.okafor@larkfieldbank.example
+Date: Mon, 02 Nov 2026 09:30:00 +0000
+Subject: ISO 20022 migration: weekly status
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning Meera,
+
+Please find the weekly status for the ISO 20022 payments migration below. The=
+ core banking release R14 has slipped by two weeks, moving the test window in=
+to an amber risk zone. All other workstreams remain on schedule, and the migr=
+ation plan has been updated accordingly. I will raise this dependency at the =
+programme board on 12=E2=80=AFNov, but wanted to keep you informed before you=
+r leave.
+
+Kind regards,
+Lucas

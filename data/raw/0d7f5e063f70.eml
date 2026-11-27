@@ -1,0 +1,25 @@
+Message-ID: <179573990383.20420.1159920625195256660@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: daniel.okafor@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Thu, 12 Nov 2026 11:45:00 +0000
+Subject: Re: Core banking R14 slip: impact on ISO 20022
+In-Reply-To: <179573990383.20420.9598299204064450632@larkfieldbank.example>
+References: <179573990382.20420.3798056438661253671@larkfieldbank.example>
+ <179573990382.20420.12660473924385614197@larkfieldbank.example>
+ <179573990383.20420.9598299204064450632@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Daniel,
+
+Following up on the R14 delay, the test window remains amber and we have iden=
+tified a reduced buffer of three days for regression testing. Should the impa=
+ct assessment confirm a tighter schedule, we may need to request an additiona=
+l test slot from the infrastructure team or consider a phased cut=E2=80=91ove=
+r. I=E2=80=99ll keep the team informed and stand ready to support any mitigat=
+ion actions you decide on.
+
+Regards,
+Lucas

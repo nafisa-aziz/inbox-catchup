@@ -1,0 +1,24 @@
+Message-ID: <179573979339.20420.18209942448784111914@larkfieldbank.example>
+From: Kenji Watanabe <kenji.watanabe@larkfieldbank.example>
+To: helen.clarke@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Wed, 04 Nov 2026 10:15:00 +0000
+Subject: Re: Treasury Liquidity Dashboard: estimate concerns
+In-Reply-To: <179573979339.20420.14345523527362461612@larkfieldbank.example>
+References: <179573979339.20420.14345523527362461612@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Helen,
+
+Thanks for flagging the concerns. The current estimate reflects a phased arch=
+itecture =E2=80=93 a data ingestion layer, real=E2=80=91time aggregation engi=
+ne and a visualisation front=E2=80=91end =E2=80=93 each requiring specialised=
+ resources and integration testing. I have attached a high=E2=80=91level brea=
+kdown of effort per work=E2=80=91stream and the assumptions underpinning the =
+cost model. Please let me know if any of these components can be scoped down =
+to meet a tighter timeline.
+
+Best regards,
+Kenji

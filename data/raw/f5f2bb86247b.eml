@@ -1,0 +1,22 @@
+Message-ID: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: ananya.iyer@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example
+Date: Tue, 03 Nov 2026 09:15:00 +0000
+Subject: Sev 1 defect: duplicate client records after KYC refresh
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+During the latest KYC refresh run, the job has created duplicate client recor=
+ds in the client master. The issue is reproducible and is currently blocking =
+further UAT cycles. Severity is rated as 1 due to potential regulatory impact=
+ and client confusion. We need an immediate decision on whether to implement =
+a temporary workaround or pause the go=E2=80=91live schedule to allow a full =
+fix.
+
+Thanks,
+Rohit

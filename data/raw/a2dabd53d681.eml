@@ -1,0 +1,21 @@
+Message-ID: <179573977184.20420.17645764021008212520@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 02 Nov 2026 09:30:00 +0000
+Subject: POC weekly update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sofia,
+
+Please find this week=E2=80=99s progress on the AI Trade Document Checking PO=
+C. We have completed model training on the latest data set, achieving 87% fie=
+ld=E2=80=91level accuracy =E2=80=93 still short of the 92% target. The rule=
+=E2=80=91based validation module is now integrated and we are running end=E2=
+=80=91to=E2=80=91end tests on a sample of 150 LCs. No critical blockers at pr=
+esent.
+
+Kind regards,
+Arjun

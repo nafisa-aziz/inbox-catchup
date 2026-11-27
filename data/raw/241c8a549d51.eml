@@ -1,0 +1,20 @@
+Message-ID: <179573996792.20420.996710517335595624@larkfieldbank.example>
+From: Tom Gallagher <tom.gallagher@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: priyanka.bose@larkfieldbank.example
+Date: Thu, 05 Nov 2026 09:30:00 +0000
+Subject: Performance test results: 380 TPS vs 500 target
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+The latest performance test for the Cash Management API Platform achieved 380=
+ transactions per second, short of our 500 TPS target. We have two options: r=
+un a two=E2=80=91week tuning sprint, which would push the go=E2=80=91live dat=
+e, or agree a phased target with the business and deliver the remaining capac=
+ity later. Could you let us know which route you prefer?
+
+Thanks,
+Tom

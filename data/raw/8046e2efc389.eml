@@ -1,0 +1,25 @@
+Message-ID: <179573982610.20420.4930072860926988400@larkfieldbank.example>
+From: Kenji Watanabe <kenji.watanabe@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Tue, 27 Oct 2026 14:10:00 +0000
+Subject: Re: Architecture options and sizing
+In-Reply-To: <179573982609.20420.11576957737130160974@larkfieldbank.example>
+References: <179573982609.20420.11576957737130160974@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Following your request, I have drafted two architecture options for the Liqui=
+dity Dashboard. Option=E2=80=AF1 is a traditional three=E2=80=91tier deployme=
+nt on our private data=E2=80=91centre, while Option=E2=80=AF2 leverages a hyb=
+rid cloud model with the analytics layer in the public cloud. I have attached=
+ the sizing tables for compute, storage and network for both options.
+
+The infrastructure cost estimates are still pending from the Cloud Services t=
+eam, so I have left those cells blank for the moment. I will chase them today=
+ and update the document as soon as I have figures.
+
+Kind regards,
+Kenji

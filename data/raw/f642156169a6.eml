@@ -1,0 +1,23 @@
+Message-ID: <179573968894.20420.10957803417769734482@larkfieldbank.example>
+From: Arjun Nair <arjun.nair@larkfieldbank.example>
+To: sofia.martins@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 10:00:00 +0000
+Subject: POC interim results and approach decision
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sofia,
+
+I wanted to share the latest interim results from the AI Trade Document Check=
+ing proof of concept. After processing the current test set, we have achieved=
+ 87% field=E2=80=91level accuracy, which falls short of our 92% target. The s=
+hortfall appears to be driven mainly by inconsistencies in the OCR layer for =
+handwritten fields.
+
+I have attached the detailed metrics and a brief analysis of the error catego=
+ries. Please let me know your thoughts on the next steps.
+
+Best regards,
+Arjun

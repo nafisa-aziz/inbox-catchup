@@ -1,0 +1,24 @@
+Message-ID: <179574002212.20420.1951968416210252667@larkfieldbank.example>
+From: Tom Gallagher <tom.gallagher@larkfieldbank.example>
+To: fatima.zahra@corvane.example
+Cc: meera.rao@larkfieldbank.example
+Date: Thu, 05 Nov 2026 09:30:00 +0000
+Subject: Re: Resignation of senior developer and replacement
+In-Reply-To: <179574002211.20420.2327664069097437862@larkfieldbank.example>
+References: <179574002211.20420.2327664069097437862@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Fatima,
+
+Thanks for the heads=E2=80=91up. My main concern is the impact on the NFR wor=
+k =E2=80=93 the performance testing schedule is tight and we are still short =
+of the 500=E2=80=AFTPS target. Bringing a new developer on board at this stag=
+e could delay the final validation and the upcoming DR fail=E2=80=91over test=
+. Could you confirm that Priya will be fully ramped up before the performance=
+ test window closes on 25 November? If not, we may need to adjust the timelin=
+e.
+
+Best,
+Tom

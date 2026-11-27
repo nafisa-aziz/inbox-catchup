@@ -1,0 +1,27 @@
+Message-ID: <179573954170.20420.5418609391563378643@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example, rohit.malhotra@larkfieldbank.example,
+ claire.bennett@larkfieldbank.example
+Date: Tue, 10 Nov 2026 10:15:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954169.20420.18352538979010157575@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+ <179573954166.20420.8441233515951302285@larkfieldbank.example>
+ <179573954167.20420.12096899363493293407@larkfieldbank.example>
+ <179573954168.20420.15577084639983136284@larkfieldbank.example>
+ <179573954169.20420.18352538979010157575@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+From an application support standpoint, the script workaround would create a =
+new L1 ticket type for duplicate=E2=80=91record alerts, which we are not curr=
+ently staffed for. The full fix, while delaying go=E2=80=91live, would keep t=
+he support model unchanged and avoid a permanent monitoring burden. Please fa=
+ctor this into your recommendation to Meera.
+
+Best,
+Vikram

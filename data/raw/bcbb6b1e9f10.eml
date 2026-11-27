@@ -1,0 +1,24 @@
+Message-ID: <179573956283.20420.1645147169860633676@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: vikram.shah@larkfieldbank.example
+Date: Tue, 03 Nov 2026 10:15:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179573956281.20420.9425463934647175625@larkfieldbank.example>
+References: <179573956281.20420.9425463934647175625@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Thanks for sharing the draft. From an onboarding perspective, the first=E2=80=
+=91line (L1) queries are tightly coupled to the KYC and client=E2=80=91data f=
+lows, which are best handled by Application Support. They have the technical =
+expertise to resolve duplicate=E2=80=91record issues and can feed back to the=
+ business quickly. I would therefore recommend that L1 ownership sits with Ap=
+plication Support, with Ops providing escalation support for non=E2=80=91tech=
+nical queries.
+
+Best,
+Claire

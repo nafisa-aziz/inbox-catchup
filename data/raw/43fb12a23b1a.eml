@@ -1,0 +1,21 @@
+Message-ID: <179573959996.20420.12135002761432322804@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: ananya.iyer@larkfieldbank.example
+Date: Thu, 05 Nov 2026 09:30:00 +0000
+Subject: URGENT: Defect A-213 login page error
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+During UAT this morning we encountered a critical issue (Defect A-213) where =
+the client login page throws a 500 error after entering credentials. The defe=
+ct is reproducible on both test and staging environments and is blocking furt=
+her scenario testing. Given the severity, we need an immediate fix before the=
+ next test cycle. Could you please advise on the priority and any interim wor=
+k=E2=80=91around we can apply while the dev team investigates?
+
+Thanks,
+Rohit

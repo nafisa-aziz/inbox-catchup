@@ -1,0 +1,23 @@
+Message-ID: <179573995733.20420.8664393869555776280@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 14:15:00 +0000
+Subject: Re: Test environment booking clash
+In-Reply-To: <179573995732.20420.11396482710049323482@larkfieldbank.example>
+References: <179573995731.20420.7662658775392636809@larkfieldbank.example>
+ <179573995732.20420.11396482710049323482@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+That works perfectly. Let=E2=80=99s allocate the morning of 11 November to yo=
+ur UAT and reserve the afternoon for our integration testing. I will update t=
+he environment calendar and inform the Payments Technology team of the revise=
+d slot. Thank you for the quick resolution =E2=80=93 this should keep both pr=
+ojects on track without impacting the upcoming go=E2=80=91live dates.
+
+Kind regards,
+Lucas

@@ -1,0 +1,24 @@
+Message-ID: <179573966661.20420.7680065454235682799@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Fri, 06 Nov 2026 09:15:00 +0000
+Subject: Re: UAT exit criteria document
+In-Reply-To: <179573966653.20420.2358581649262987731@larkfieldbank.example>
+References: <179573966653.20420.2358581649262987731@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Please find attached the UAT exit criteria document for the Corporate Onboard=
+ing Portal. The criteria cover functional sign=E2=80=91off, defect severity t=
+hresholds, and the required regression test coverage. I have highlighted the =
+open items in yellow =E2=80=93 primarily the duplicate=E2=80=91record issue w=
+e discussed.
+
+Could you review and confirm your approval, or let me know if any changes are=
+ needed before we circulate it to the CAB?
+
+Kind regards,
+Rohit

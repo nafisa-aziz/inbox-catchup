@@ -1,0 +1,31 @@
+Message-ID: <179573954169.20420.18352538979010157575@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: rohit.malhotra@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example, mark.ellis@brightway.example
+Date: Mon, 09 Nov 2026 09:45:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954168.20420.15577084639983136284@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+ <179573954166.20420.8441233515951302285@larkfieldbank.example>
+ <179573954167.20420.12096899363493293407@larkfieldbank.example>
+ <179573954168.20420.15577084639983136284@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+We have two clear paths:
+
+1. **Workaround** =E2=80=93 Deploy a de=E2=80=91duplication script overnight.=
+ This would allow us to keep the 30=E2=80=AFNov go=E2=80=91live but adds L1 m=
+onitoring and a risk of residual duplicates.
+2. **Full fix** =E2=80=93 Implement the code change, run a full regression su=
+ite and retest UAT. This would push the go=E2=80=91live to early December (es=
+timated 5=E2=80=91day delay) and require updated hyper=E2=80=91care staffing.
+
+Could you confirm which option you would like us to pursue?
+
+Thanks,
+Ananya

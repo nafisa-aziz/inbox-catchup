@@ -1,0 +1,27 @@
+Message-ID: <179573956284.20420.4028175981510675463@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: claire.bennett@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Mon, 09 Nov 2026 15:20:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179573956283.20420.6994024463543920609@larkfieldbank.example>
+References: <179573956281.20420.9425463934647175625@larkfieldbank.example>
+ <179573956283.20420.1645147169860633676@larkfieldbank.example>
+ <179573956283.20420.16051008599874666102@larkfieldbank.example>
+ <179573956283.20420.6994024463543920609@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Claire,
+
+I have considered Priyanka=E2=80=99s hybrid suggestion, but the split L1 arra=
+ngement could cause confusion for our service desk and the client community. =
+We risk duplicated effort and longer resolution times, especially with the KY=
+C=E2=80=91refresh defect still open. I remain convinced that a single L1 owne=
+r =E2=80=93 Operations =E2=80=93 is the safest route until the defect is reso=
+lved. Could we agree to keep Ops as L1 and revisit the model after the go=E2=
+=80=91live stabilisation period?
+
+Thanks,
+Vikram

@@ -1,0 +1,25 @@
+Message-ID: <179573956283.20420.16051008599874666102@larkfieldbank.example>
+From: Vikram Shah <vikram.shah@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: claire.bennett@larkfieldbank.example
+Date: Wed, 04 Nov 2026 14:45:00 +0000
+Subject: Re: Draft RACI: post-go-live support model
+In-Reply-To: <179573956283.20420.1645147169860633676@larkfieldbank.example>
+References: <179573956281.20420.9425463934647175625@larkfieldbank.example>
+ <179573956283.20420.1645147169860633676@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I appreciate Claire=E2=80=99s view, however the day=E2=80=91to=E2=80=91day ha=
+ndling of client=E2=80=91onboarding incidents is currently performed by the O=
+perations team. They have the business context to triage and resolve L1 ticke=
+ts promptly, especially when the issue relates to client communication or dat=
+a entry errors. Shifting L1 to Application Support would introduce a hand=E2=
+=80=91over delay and could impact our go=E2=80=91live readiness. I therefore =
+propose that Ops retains L1 ownership, with Application Support acting as L2.
+
+Regards,
+Vikram

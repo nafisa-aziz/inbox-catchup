@@ -1,0 +1,24 @@
+Message-ID: <179573996793.20420.18266626958834201310@larkfieldbank.example>
+From: Daniel Okafor <daniel.okafor@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Cc: tom.gallagher@larkfieldbank.example, priyanka.bose@larkfieldbank.example
+Date: Mon, 09 Nov 2026 11:00:00 +0000
+Subject: Re: Performance test results: 380 TPS vs 500 target
+In-Reply-To: <179573996792.20420.13295692818929506492@larkfieldbank.example>
+References: <179573996792.20420.996710517335595624@larkfieldbank.example>
+ <179573996792.20420.13295692818929506492@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+Tom has flagged that the API platform is currently 120 TPS below target. The =
+two options on the table are a two=E2=80=91week tuning sprint, which would sh=
+ift the delivery schedule, or a phased delivery with a business=E2=80=91agree=
+d interim target. Priyanka will have an impact summary ready shortly. Please =
+let us know your preferred direction so we can align resources and update the=
+ programme plan.
+
+Regards,
+Daniel

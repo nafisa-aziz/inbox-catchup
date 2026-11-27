@@ -1,0 +1,23 @@
+Message-ID: <179573995731.20420.7662658775392636809@larkfieldbank.example>
+From: Lucas Moreau <lucas.moreau@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Wed, 04 Nov 2026 09:30:00 +0000
+Subject: Test environment booking clash
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+I hope you are well. I have just noticed that the test environment we both re=
+ly on for Project A and the Payments Migration (Project D) is booked for over=
+lapping windows next week. Our team needs the environment on 10=E2=80=9111 No=
+vember for integration testing, while I understand your team has it reserved =
+on 11=E2=80=9112 November for UAT cycles. Could we discuss a possible split o=
+r alternative timings? It would be helpful to avoid any delays to the go=E2=
+=80=91live schedule.
+
+Thanks for your cooperation.
+
+Lucas

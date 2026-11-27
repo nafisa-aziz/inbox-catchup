@@ -1,0 +1,23 @@
+Message-ID: <179573954166.20420.8441233515951302285@larkfieldbank.example>
+From: Ananya Iyer <ananya.iyer@larkfieldbank.example>
+To: rohit.malhotra@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example, claire.bennett@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example, mark.ellis@brightway.example
+Date: Wed, 04 Nov 2026 10:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rohit,
+
+Thanks for flagging this. I have raised the issue with the Brightway developm=
+ent team and asked them to assess the root cause. At this stage we have two o=
+ptions: a quick script=E2=80=91based cleanup that would run overnight (workar=
+ound) or a code change that would require a regression test cycle. I will col=
+late their recommendations by end of day tomorrow.
+
+Best,
+Ananya

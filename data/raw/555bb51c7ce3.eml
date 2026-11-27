@@ -1,0 +1,26 @@
+Message-ID: <179573954168.20420.15577084639983136284@larkfieldbank.example>
+From: Claire Bennett <claire.bennett@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example, rohit.malhotra@larkfieldbank.example,
+ vikram.shah@larkfieldbank.example
+Date: Fri, 06 Nov 2026 14:00:00 +0000
+Subject: Re: Sev 1 defect: duplicate client records after KYC refresh
+In-Reply-To: <179573954167.20420.12096899363493293407@larkfieldbank.example>
+References: <179573954159.20420.11051821534425597296@larkfieldbank.example>
+ <179573954166.20420.8441233515951302285@larkfieldbank.example>
+ <179573954167.20420.12096899363493293407@larkfieldbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ananya,
+
+From an operations perspective, any duplicate client record could lead to mis=
+=E2=80=91routed payments and regulatory breaches. A script=E2=80=91based work=
+around would require manual monitoring and could still expose us to client co=
+mplaints. I am inclined to support a full fix, even if it means a short delay=
+ to the 30=E2=80=AFNov go=E2=80=91live. Please confirm the impact on the over=
+all timeline and any mitigation steps you propose.
+
+Kind regards,
+Claire

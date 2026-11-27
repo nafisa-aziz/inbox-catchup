@@ -1,0 +1,24 @@
+Message-ID: <179573986469.20420.3616700464376583184@larkfieldbank.example>
+From: Kenji Watanabe <kenji.watanabe@larkfieldbank.example>
+To: meera.rao@larkfieldbank.example
+Date: Tue, 10 Nov 2026 09:30:00 +0000
+Subject: Which scope option should I estimate?
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Meera,
+
+I hope you=E2=80=99re well. As we finalise the architecture options for the T=
+reasury Liquidity Dashboard, I need clarification on the estimation approach.=
+ Should we re=E2=80=91estimate the full=E2=80=91scope solution, which include=
+s all planned analytics and integration points, or focus on a reduced MVP sco=
+pe that delivers the core dashboard functionality for the first release? The =
+business is keen to understand the cost and timeline implications of each opt=
+ion before the steering committee meets next week.
+
+Your guidance will help us align the sizing work with the governance model we=
+=E2=80=99re proposing.
+
+Thanks,
+Kenji

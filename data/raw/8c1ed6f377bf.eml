@@ -1,0 +1,25 @@
+Message-ID: <179573958805.20420.6581577815628356234@larkfieldbank.example>
+From: Rohit Malhotra <rohit.malhotra@larkfieldbank.example>
+To: ananya.iyer@larkfieldbank.example
+Cc: meera.rao@larkfieldbank.example
+Date: Tue, 03 Nov 2026 09:15:00 +0000
+Subject: UAT daily status report
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Good morning Ananya,
+
+Here is the UAT status for Tuesday 3 November:
+- Test cases executed: 112 (78% of total)
+- Passed: 95 (84.8%)
+- Failed: 17 (15.2%)
+- Open defects: Severity 1 =E2=80=93 2, Severity 2 =E2=80=93 5, Severity 3 =
+=E2=80=93 3
+The two Severity=E2=80=911 issues relate to the KYC refresh job creating dupl=
+icate client records. The team is investigating a temporary data=E2=80=91filt=
+er workaround while a permanent fix is being scoped. No impact on the planned=
+ go=E2=80=91live date has been identified yet.
+
+Kind regards,
+Rohit
