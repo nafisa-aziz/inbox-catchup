@@ -25,6 +25,21 @@ def summarise_thread(thread_emails):
     first = thread_emails[0]
     last = thread_emails[-1]
 
+    meera_ever_in_to = False
+    meera_mentioned = False
+
+    for email in thread_emails:
+        if MEERA_EMAIL in email["to"]:
+            meera_ever_in_to = True
+            break
+
+    for email in thread_emails:
+            if 'meera' in email["body"].lower():
+                meera_mentioned = True
+                break
+            
+
+ 
     summary = {
         "subject": first["subject"],
         "email_count": len(thread_emails),
@@ -32,15 +47,20 @@ def summarise_thread(thread_emails):
         "meera_started": first["from_email"] == MEERA_EMAIL,
         "last_sender": last["from_email"],
         "meera_in_to": MEERA_EMAIL in last["to"],
+        "meera_ever_in_to": meera_ever_in_to,
+        "meera_mentioned": meera_mentioned,
         "meera_in_cc": MEERA_EMAIL in last["cc"],
         "first_date": first["date"],
         "last_date": last["date"],
+
+        
     }
     return summary
 
 
 if __name__ == "__main__":
     emails = load_emails(RAW_DIR)
+
     threads = group_threads(emails)
     print("Threads:", len(threads))
 
