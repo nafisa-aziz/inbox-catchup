@@ -1,7 +1,12 @@
 import json
 import os
+import time
+
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import OpenAI, APIError
+
+MAX_ATTEMPTS = 3
+PAUSE_SECONDS = 20
 
 from inbox_catchup.ingest import load_emails
 from inbox_catchup.threads import RAW_DIR, MEERA_EMAIL, group_threads, summarise_thread
@@ -54,9 +59,7 @@ Reply with JSON only, no other text, in exactly this shape:
 
 def ask_ai(prompt):
     """Send the prompt to Groq and return the raw reply text."""
-
-   
-
+       
     load_dotenv()
     api_key = os.environ.get("GROQ_API_KEY")
 
@@ -120,35 +123,28 @@ def parse_result(raw_ai_response):
 
 def classify_thread(thread_emails):
     """Run one thread through format, prompt, AI and checks; return the result."""
-    pass
-    global thread_text, prompt, raw_ai_response, raw_reply
+    thread_text= format_thread(thread_emails)
+    prompt = build_prompt(thread_text)
 
-    #  thread_text = format_thread(thread_emails)
-    #  prompt = build_prompt(thread_text)
-    #  raw_ai_response = ask_ai(prompt)
-    #  raw_reply = parse_result(raw_ai_response)
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            raw_reply = ask_ai(prompt)
+            return(parse_result(raw_reply))
+            
+        except (RuntimeError, ValueError) as error:
+            print(f"Attempt {attempt} failed: {error}")
+            if attempt < MAX_ATTEMPTS:
+                print(f"Pausing for {PAUSE_SECONDS} seconds before retrying...")
+                time.sleep(PAUSE_SECONDS)
+            else:
+                raise RuntimeError("Max attempts reached. Classification failed.")
+
+    return {"category": None, "reason":  f"AI failed after {MAX_ATTEMPTS} attempts"}
 
 
 if __name__ == "__main__":
     emails = load_emails(RAW_DIR)
     threads = group_threads(emails)
     first_thread = list(threads.values())[0]
-    thread_text = format_thread(first_thread)
-
-    # raw_reply = ask_ai(build_prompt(thread_text))   # paused: saves API calls
-    # print(raw_reply)
-
-    good = '{"category": "left_open", "reason": "Meera is waiting on Kenji for costs."}'
-    print(parse_result(good))
-
-    bad_replies = [
-        'not json at all',
-        '{"category": "urgent", "reason": "x"}',
-        '{"category": "fyi"}',
-    ]
-    for bad in bad_replies:
-        try:
-            parse_result(bad)
-            print("NOT REJECTED:", bad)
-        except ValueError as error:
-            print("Rejected:", error)
+    result = classify_thread(first_thread)
+    print(f"Classification result: {result}")
