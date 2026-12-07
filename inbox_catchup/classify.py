@@ -1,10 +1,10 @@
+import json
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
 from inbox_catchup.ingest import load_emails
 from inbox_catchup.threads import RAW_DIR, MEERA_EMAIL, group_threads, summarise_thread
-
 
 
 CATEGORIES = ["waiting_on_me", "needs_decision", "left_open", "fyi"]
@@ -55,13 +55,14 @@ Reply with JSON only, no other text, in exactly this shape:
 def ask_ai(prompt):
     """Send the prompt to Groq and return the raw reply text."""
 
+   
+
     load_dotenv()
     api_key = os.environ.get("GROQ_API_KEY")
 
     if not api_key:
         raise RuntimeError("GROQ_API_KEY not found. Check your .env file.")
-    
-       
+
     client = OpenAI(api_key=api_key, base_url="https://api.groq.com/openai/v1")
     print(f"Prompt length: {len(prompt)} characters")
 
@@ -94,8 +95,28 @@ def ask_ai(prompt):
 
 def parse_result(raw_ai_response):
     """Check the reply is valid JSON with an allowed category; return it as a dict."""
-    pass
+    if not isinstance(raw_ai_response, str) or not raw_ai_response.strip():
+        raise ValueError("AI response is empty")
 
+    try:
+        result = json.loads(raw_ai_response)
+    except json.JSONDecodeError:
+        raise ValueError(f"AI response is not valid JSON: {raw_ai_response[:100]}")
+
+    if not isinstance(result, dict):
+        raise ValueError("AI response is not a JSON object")
+
+    for key in ["category", "reason"]:
+        if key not in result:
+            raise ValueError(f"Missing key: {key}")
+
+    if result["category"] not in CATEGORIES:
+        raise ValueError(f"Invalid category: {result['category']}")
+
+    if not isinstance(result["reason"], str) or not result["reason"].strip():
+        raise ValueError("Reason is empty or not text")
+
+    return result
 
 def classify_thread(thread_emails):
     """Run one thread through format, prompt, AI and checks; return the result."""
@@ -113,7 +134,21 @@ if __name__ == "__main__":
     threads = group_threads(emails)
     first_thread = list(threads.values())[0]
     thread_text = format_thread(first_thread)
-    # print (thread_text)
-    print(build_prompt(thread_text))
-    raw_ai_response = ask_ai(build_prompt(thread_text))
-    print(f"Raw AI response: {raw_ai_response}")
+
+    # raw_reply = ask_ai(build_prompt(thread_text))   # paused: saves API calls
+    # print(raw_reply)
+
+    good = '{"category": "left_open", "reason": "Meera is waiting on Kenji for costs."}'
+    print(parse_result(good))
+
+    bad_replies = [
+        'not json at all',
+        '{"category": "urgent", "reason": "x"}',
+        '{"category": "fyi"}',
+    ]
+    for bad in bad_replies:
+        try:
+            parse_result(bad)
+            print("NOT REJECTED:", bad)
+        except ValueError as error:
+            print("Rejected:", error)
