@@ -1,0 +1,282 @@
+[
+  {
+    "label": "<179573982609.20420.11576957737130160974@larkfieldbank.example>",
+    "subject": "Architecture options and sizing",
+    "category": "left_open",
+    "reason": "Meera started this thread and no one replied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573970506.20420.15148073606374429184@larkfieldbank.example>",
+    "subject": "POC evaluation criteria sign-off",
+    "category": "left_open",
+    "reason": "Meera started this thread and no one replied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573966653.20420.2358581649262987731@larkfieldbank.example>",
+    "subject": "UAT exit criteria document",
+    "category": "waiting_on_me",
+    "reason": "Rohit is waiting for Meera to review and approve the UAT exit criteria document",
+    "source": "ai"
+  },
+  {
+    "label": "<179573992650.20420.5167480352563710102@larkfieldbank.example>",
+    "subject": "R14 dependency for programme board",
+    "category": "fyi",
+    "reason": "Lucas acknowledged the update; no action required from Meera",
+    "source": "ai"
+  },
+  {
+    "label": "<179574017938.20420.16861835451874213842@larkfieldbank.example>",
+    "subject": "Automatic reply: Out of office",
+    "category": "fyi",
+    "reason": "Auto-reply",
+    "source": "rules"
+  },
+  {
+    "label": "<179573956281.20420.9425463934647175625@larkfieldbank.example>",
+    "subject": "Draft RACI: post-go-live support model",
+    "category": "waiting_on_me",
+    "reason": "Priyanka and Vikram are awaiting Meera's confirmation/approval of the L1 ownership approach",
+    "source": "ai"
+  },
+  {
+    "label": "<179574004305.20420.4809133960242914218@larkfieldbank.example>",
+    "subject": "Knowledge transfer plan for key vendor roles",
+    "category": "left_open",
+    "reason": "Meera requested a knowledge\u2011transfer plan and the vendor has not yet delivered it",
+    "source": "ai"
+  },
+  {
+    "label": "<179574012988.20420.14119781469127807190@larkfieldbank.example>",
+    "subject": "Reminder: RAID log review",
+    "category": "waiting_on_me",
+    "reason": "Priyanka is waiting for Meera to update and upload the RAID log",
+    "source": "ai"
+  },
+  {
+    "label": "<179573977184.20420.17645764021008212520@larkfieldbank.example>",
+    "subject": "POC weekly update",
+    "category": "fyi",
+    "reason": "Meera never in To, only copied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573988055.20420.18056288988814526867@larkfieldbank.example>",
+    "subject": "ISO 20022 migration: weekly status",
+    "category": "fyi",
+    "reason": "Lucas and Priyanka are updating Meera on status without requiring her action",
+    "source": "ai"
+  },
+  {
+    "label": "<179574014087.20420.7660829776875726993@larkfieldbank.example>",
+    "subject": "Mandatory training due 30 Nov",
+    "category": "waiting_on_me",
+    "reason": "HR Learning needs Meera to complete the mandatory compliance training",
+    "source": "ai"
+  },
+  {
+    "label": "<179573958805.20420.6581577815628356234@larkfieldbank.example>",
+    "subject": "UAT daily status report",
+    "category": "fyi",
+    "reason": "Meera never in To, only copied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573954159.20420.11051821534425597296@larkfieldbank.example>",
+    "subject": "Sev 1 defect: duplicate client records after KYC refresh",
+    "category": "needs_decision",
+    "reason": "Ananya is awaiting Meera's choice between workaround or full fix affecting go-live timeline",
+    "source": "ai"
+  },
+  {
+    "label": "<179574006190.20420.3565272951115270541@larkfieldbank.example>",
+    "subject": "Penetration test scheduling",
+    "category": "fyi",
+    "reason": "Conversation between Sam and Tom about scheduling a penetration test, no action required from Meera",
+    "source": "ai"
+  },
+  {
+    "label": "<179573979339.20420.14345523527362461612@larkfieldbank.example>",
+    "subject": "Treasury Liquidity Dashboard: estimate concerns",
+    "category": "fyi",
+    "reason": "Meera is CC'd on the estimate discussion but no direct action is requested from her",
+    "source": "ai"
+  },
+  {
+    "label": "<179573963769.20420.16885798816980015888@larkfieldbank.example>",
+    "subject": "Ops user training dates",
+    "category": "fyi",
+    "reason": "Meera never in To, only copied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573974844.20420.9148042278990185269@larkfieldbank.example>",
+    "subject": "Model risk documentation for POC",
+    "category": "fyi",
+    "reason": "Meera never in To, only copied",
+    "source": "rules"
+  },
+  {
+    "label": "<179573995731.20420.7662658775392636809@larkfieldbank.example>",
+    "subject": "Test environment booking clash",
+    "category": "fyi",
+    "reason": "Meera never in To, only copied",
+    "source": "rules"
+  },
+  {
+    "label": "<179574002211.20420.2327664069097437862@larkfieldbank.example>",
+    "subject": "Resignation of senior developer and replacement",
+    "category": "waiting_on_me",
+    "reason": "Fatima/Priyanka are awaiting Meera's approval to onboard Priya Singh",
+    "source": "ai"
+  },
+  {
+    "label": "<179574016738.20420.10320749473551843376@larkfieldbank.example>",
+    "subject": "Larkfield Bank town hall and newsletter",
+    "category": "fyi",
+    "reason": "Meera was CC'd on a newsletter and town\u2011hall info with no direct request for her action",
+    "source": "ai"
+  },
+  {
+    "label": "<179573996792.20420.996710517335595624@larkfieldbank.example>",
+    "subject": "Performance test results: 380 TPS vs 500 target",
+    "category": "needs_decision",
+    "reason": "Tom and Daniel are waiting for Meera to choose between a two\u2011week tuning sprint or a phased delivery approach",
+    "source": "ai"
+  },
+  {
+    "label": "<179573959996.20420.12135002761432322804@larkfieldbank.example>",
+    "subject": "URGENT: Defect A-213 login page error",
+    "category": "fyi",
+    "reason": "Meera was CC'd on updates about Defect A-213 but no direct request was made",
+    "source": "ai"
+  },
+  {
+    "label": "<179573981382.20420.798588107035133160@larkfieldbank.example>",
+    "subject": "Steering committee for Liquidity Dashboard",
+    "category": "waiting_on_me",
+    "reason": "Daniel asked Meera to draft a full governance model for the Liquidity Dashboard after her return",
+    "source": "ai"
+  },
+  {
+    "label": "<179573990382.20420.3798056438661253671@larkfieldbank.example>",
+    "subject": "Core banking R14 slip: impact on ISO 20022",
+    "category": "waiting_on_me",
+    "reason": "Daniel asked Meera to assess the R14 slip impact and include findings in the programme board report",
+    "source": "ai"
+  },
+  {
+    "label": "<179573968894.20420.10957803417769734482@larkfieldbank.example>",
+    "subject": "POC interim results and approach decision",
+    "category": "needs_decision",
+    "reason": "Daniel is asking Meera to decide between extending the pilot or switching to a vendor",
+    "source": "ai"
+  },
+  {
+    "label": "<179574007570.20420.17631161313350364272@larkfieldbank.example>",
+    "subject": "Sprint 14 review notes",
+    "category": "fyi",
+    "reason": "Fatima sent sprint notes with no direct request for Meera",
+    "source": "ai"
+  },
+  {
+    "label": "<179573993941.20420.10313558625312724647@larkfieldbank.example>",
+    "subject": "Payments Tech newsletter, November",
+    "category": "fyi",
+    "reason": "Lucas sent a newsletter with no action required from Meera",
+    "source": "ai"
+  },
+  {
+    "label": "<179573965008.20420.6489576773236957261@larkfieldbank.example>",
+    "subject": "Hypercare staffing and funding",
+    "category": "needs_decision",
+    "reason": "Vikram and Ananya are awaiting Meera's decision on which budget line should cover the extra hypercare staffing",
+    "source": "ai"
+  },
+  {
+    "label": "<179574011806.20420.14836270129502621217@larkfieldbank.example>",
+    "subject": "Monthly programme report due 18 Nov",
+    "category": "waiting_on_me",
+    "reason": "Daniel Okafor is awaiting Meera to provide the updated RAG status for the five projects",
+    "source": "ai"
+  },
+  {
+    "label": "<179573985604.20420.2877551250104377468@larkfieldbank.example>",
+    "subject": "Budget approval timeline for FY27",
+    "category": "fyi",
+    "reason": "Meera was CC'd on a budget timeline update with no direct request for her action",
+    "source": "ai"
+  },
+  {
+    "label": "<179573963366.20420.5013510547819418858@larkfieldbank.example>",
+    "subject": "CAB slot for Onboarding Portal go-live",
+    "category": "waiting_on_me",
+    "reason": "Grace Liu is awaiting Meera's confirmation of the CAB slot date",
+    "source": "ai"
+  },
+  {
+    "label": "<179573954303.20420.6767586942204392207@larkfieldbank.example>",
+    "subject": "Go-live readiness checklist for review",
+    "category": "waiting_on_me",
+    "reason": "Ananya is waiting for Meera to review and approve the go\u2011live readiness checklist",
+    "source": "ai"
+  },
+  {
+    "label": "<179573986469.20420.3616700464376583184@larkfieldbank.example>",
+    "subject": "Which scope option should I estimate?",
+    "category": "needs_decision",
+    "reason": "Kenji is asking Meera to decide between full\u2011scope or MVP estimation, a choice impacting project scope and budget",
+    "source": "ai"
+  },
+  {
+    "label": "<179574000072.20420.12214913666593173435@larkfieldbank.example>",
+    "subject": "DR failover test window",
+    "category": "waiting_on_me",
+    "reason": "Tom Gallagher is waiting for Meera to confirm a weekend slot for the DR failover test",
+    "source": "ai"
+  },
+  {
+    "label": "<179573984539.20420.6411800576029776379@larkfieldbank.example>",
+    "subject": "Invitation: Planning workshop, Thu 19 Nov",
+    "category": "waiting_on_me",
+    "reason": "Priyanka Bose is waiting for Meera to confirm attendance",
+    "source": "ai"
+  },
+  {
+    "label": "<179574010842.20420.5702950764533156108@larkfieldbank.example>",
+    "subject": "Cash Management API: on track update",
+    "category": "fyi",
+    "reason": "Meera was CC'd on an update with no direct action required",
+    "source": "ai"
+  },
+  {
+    "label": "<179573974269.20420.501939336799971951@larkfieldbank.example>",
+    "subject": "Extension of POC test data access",
+    "category": "waiting_on_me",
+    "reason": "Arjun is waiting for Meera to approve the data access extension",
+    "source": "ai"
+  },
+  {
+    "label": "<179573966971.20420.5474734448155754808@larkfieldbank.example>",
+    "subject": "Invitation: Go-live rehearsal, Thu 26 Nov",
+    "category": "waiting_on_me",
+    "reason": "Ananya is waiting for Meera to confirm her availability for the go\u2011live rehearsal",
+    "source": "ai"
+  },
+  {
+    "label": "<179574009181.20420.17854008646712603163@larkfieldbank.example>",
+    "subject": "Approval needed: access request REQ-48213",
+    "category": "waiting_on_me",
+    "reason": "IT Service Desk is waiting for Meera to approve access request REQ-48213",
+    "source": "ai"
+  },
+  {
+    "label": "<179573973093.20420.17895645499697985836@larkfieldbank.example>",
+    "subject": "Vendor demo: TradeLens AI document checker",
+    "category": "waiting_on_me",
+    "reason": "Sofia is waiting for Meera to confirm whether she wants a summary or has questions about the vendor demo",
+    "source": "ai"
+  }
+]

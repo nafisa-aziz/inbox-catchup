@@ -5,14 +5,15 @@ import time
 from dotenv import load_dotenv
 from openai import OpenAI, APIError
 
-MAX_ATTEMPTS = 3
-PAUSE_SECONDS = 20
-
 from inbox_catchup.ingest import load_emails
+from inbox_catchup.rules import apply_rules
 from inbox_catchup.threads import RAW_DIR, MEERA_EMAIL, group_threads, summarise_thread
 
 
 CATEGORIES = ["waiting_on_me", "needs_decision", "left_open", "fyi"]
+MAX_ATTEMPTS = 3
+PAUSE_SECONDS = 20
+OUTPUT_PATH = "data/output/predictions.json"
 
 
 def format_thread(thread_emails):
@@ -37,14 +38,15 @@ def build_prompt(thread_text):
     prompt = f"""You are helping Meera Rao, Senior Programme Manager at Larkfield Bank, catch up after leave from 2 to 13 Nov 2026. Judge the conversation as at Monday 16 Nov 2026, 08:00.
 
 Sort the conversation into exactly one category:
-- waiting_on_me: a named person is waiting on Meera's reply, review or confirmation.
-- needs_decision: the open question is a choice only Meera can make or approve.
-- left_open: Meera started it before leave, and it hasn't concluded.
-- fyi: no one is blocked if she reads it later or not at all.
+- waiting_on_me: a named person needs Meera to do a specific task so they can proceed: reply, review, sign off a document, confirm a date or slot, provide information or an assessment, or approve a routine request.
+- needs_decision: someone has put a real choice to Meera that affects the project's scope, budget, staffing, timeline or approach, and only she can make it.
+- left_open: Meera started the conversation before leave, asking for something or committing to something, and it has not concluded.
+- fyi: no one is blocked if she reads it later or not at all. This includes status reports, newsletters, announcements, calendar invitations, and issues others have already resolved.
 
 Rules when more than one fits:
-- If Meera must choose between options or approve something, use needs_decision, even if someone is also waiting.
-- If Meera started it but someone has since replied asking her for something, use waiting_on_me, not left_open.
+- A real choice with project consequences is needs_decision. A sign-off, confirmation or routine approval is waiting_on_me.
+- If Meera started it: use waiting_on_me only if someone has since asked her directly for a specific action. Otherwise use left_open, even if others have replied, disagreed or acknowledged.
+- Calendar invitations and newsletters are fyi unless someone explicitly asks Meera to reply.
 - Being in CC alone does not make it fyi. Read what is asked and of whom.
 
 Reply with JSON only, no other text, in exactly this shape:
@@ -59,41 +61,29 @@ Reply with JSON only, no other text, in exactly this shape:
 
 def ask_ai(prompt):
     """Send the prompt to Groq and return the raw reply text."""
-       
     load_dotenv()
     api_key = os.environ.get("GROQ_API_KEY")
-
     if not api_key:
         raise RuntimeError("GROQ_API_KEY not found. Check your .env file.")
 
     client = OpenAI(api_key=api_key, base_url="https://api.groq.com/openai/v1")
-    print(f"Prompt length: {len(prompt)} characters")
 
     try:
         response = client.chat.completions.create(
             model="openai/gpt-oss-120b",
             temperature=0,
-            max_tokens=8000,
+            max_tokens=4000,
             reasoning_effort="low",
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt,
-                },
-                {"role": "user", "content": prompt},
-            ],
+            messages=[{"role": "user", "content": prompt}],
         )
-        answer = response.choices[0].message.content
-        print(
-            "finish_reason:",
-            response.choices[0].finish_reason,
-            "| tokens:",
-            response.usage.completion_tokens,
-        )
-        #  print(f"AI: {answer}\n") temporarily commented out to avoid printing the AI response
-        return answer
     except Exception as e:
         raise RuntimeError(f"AI call failed: {e}")
+
+    if response.choices[0].finish_reason == "length":
+        raise RuntimeError("AI reply was cut off (finish_reason: length)")
+
+    return response.choices[0].message.content
+
 
 
 def parse_result(raw_ai_response):
@@ -123,28 +113,53 @@ def parse_result(raw_ai_response):
 
 def classify_thread(thread_emails):
     """Run one thread through format, prompt, AI and checks; return the result."""
-    thread_text= format_thread(thread_emails)
+    thread_text = format_thread(thread_emails)
     prompt = build_prompt(thread_text)
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             raw_reply = ask_ai(prompt)
-            return(parse_result(raw_reply))
-            
+            return parse_result(raw_reply)
         except (RuntimeError, ValueError) as error:
             print(f"Attempt {attempt} failed: {error}")
             if attempt < MAX_ATTEMPTS:
                 print(f"Pausing for {PAUSE_SECONDS} seconds before retrying...")
                 time.sleep(PAUSE_SECONDS)
-            else:
-                raise RuntimeError("Max attempts reached. Classification failed.")
 
-    return {"category": None, "reason":  f"AI failed after {MAX_ATTEMPTS} attempts"}
+    return {"category": None, "reason": f"AI failed after {MAX_ATTEMPTS} attempts"}
 
 
 if __name__ == "__main__":
     emails = load_emails(RAW_DIR)
     threads = group_threads(emails)
-    first_thread = list(threads.values())[0]
-    result = classify_thread(first_thread)
-    print(f"Classification result: {result}")
+
+    predictions = []
+
+    for thread_id, thread_emails in threads.items():
+        summary = summarise_thread(thread_emails)
+        result = apply_rules(summary)
+        source = "rules"
+
+        if result["category"] is None:
+            result = classify_thread(thread_emails)
+            source = "ai"
+            time.sleep(PAUSE_SECONDS)
+
+        predictions.append({
+            "label": thread_id,
+            "subject": summary["subject"],
+            "category": result["category"],
+            "reason": result["reason"],
+            "source": source,
+        })
+        print(f"{summary['subject']} | {result['category']} ({source}) | {result['reason']}")
+
+    counts = {}
+    for prediction in predictions:
+        counts[prediction["category"]] = counts.get(prediction["category"], 0) + 1
+    print(counts)
+
+    os.makedirs("data/output", exist_ok=True)
+    with open(OUTPUT_PATH, "w") as f:
+        json.dump(predictions, f, indent=2)
+    print(f"Saved {len(predictions)} predictions to {OUTPUT_PATH}")
