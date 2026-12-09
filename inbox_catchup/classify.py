@@ -3,11 +3,11 @@ import os
 import time
 
 from dotenv import load_dotenv
-from openai import OpenAI, APIError
+from openai import OpenAI
 
 from inbox_catchup.ingest import load_emails
 from inbox_catchup.rules import apply_rules
-from inbox_catchup.threads import RAW_DIR, MEERA_EMAIL, group_threads, summarise_thread
+from inbox_catchup.threads import RAW_DIR, group_threads, summarise_thread
 
 
 CATEGORIES = ["waiting_on_me", "needs_decision", "left_open", "fyi"]
@@ -18,7 +18,6 @@ OUTPUT_PATH = "data/output/predictions.json"
 
 def format_thread(thread_emails):
     """Return a string representation of the thread for AI input."""
-
     thread_text = ""
 
     for email in thread_emails:
@@ -85,7 +84,6 @@ def ask_ai(prompt):
     return response.choices[0].message.content
 
 
-
 def parse_result(raw_ai_response):
     """Check the reply is valid JSON with an allowed category; return it as a dict."""
     if not isinstance(raw_ai_response, str) or not raw_ai_response.strip():
@@ -111,6 +109,7 @@ def parse_result(raw_ai_response):
 
     return result
 
+
 def classify_thread(thread_emails):
     """Run one thread through format, prompt, AI and checks; return the result."""
     thread_text = format_thread(thread_emails)
@@ -129,10 +128,8 @@ def classify_thread(thread_emails):
     return {"category": None, "reason": f"AI failed after {MAX_ATTEMPTS} attempts"}
 
 
-if __name__ == "__main__":
-    emails = load_emails(RAW_DIR)
-    threads = group_threads(emails)
-
+def classify_all(threads):
+    """Sort every thread: rules first, AI for the rest. Return the predictions."""
     predictions = []
 
     for thread_id, thread_emails in threads.items():
@@ -145,21 +142,30 @@ if __name__ == "__main__":
             source = "ai"
             time.sleep(PAUSE_SECONDS)
 
-        predictions.append({
-            "label": thread_id,
-            "subject": summary["subject"],
-            "category": result["category"],
-            "reason": result["reason"],
-            "source": source,
-        })
-        print(f"{summary['subject']} | {result['category']} ({source}) | {result['reason']}")
+        predictions.append(
+            {
+                "label": thread_id,
+                "subject": summary["subject"],
+                "category": result["category"],
+                "reason": result["reason"],
+                "source": source,
+            }
+        )
+        print(f"{summary['subject']} | {result['category']} ({source})")
 
-    counts = {}
-    for prediction in predictions:
-        counts[prediction["category"]] = counts.get(prediction["category"], 0) + 1
-    print(counts)
+    return predictions
 
+
+def save_predictions(predictions):
+    """Write the predictions to OUTPUT_PATH as JSON."""
     os.makedirs("data/output", exist_ok=True)
-    with open(OUTPUT_PATH, "w") as f:
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(predictions, f, indent=2)
+
+
+if __name__ == "__main__":
+    emails = load_emails(RAW_DIR)
+    threads = group_threads(emails)
+    predictions = classify_all(threads)
+    save_predictions(predictions)
     print(f"Saved {len(predictions)} predictions to {OUTPUT_PATH}")

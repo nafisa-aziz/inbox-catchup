@@ -38,7 +38,7 @@
     "label": "<179573956281.20420.9425463934647175625@larkfieldbank.example>",
     "subject": "Draft RACI: post-go-live support model",
     "category": "waiting_on_me",
-    "reason": "Priyanka and Vikram are awaiting Meera's confirmation on the L1 ownership approach",
+    "reason": "Claire, Vikram and Priyanka are awaiting Meera's confirmation/approval of the L1 ownership approach",
     "source": "ai"
   },
   {
@@ -66,14 +66,14 @@
     "label": "<179573988055.20420.18056288988814526867@larkfieldbank.example>",
     "subject": "ISO 20022 migration: weekly status",
     "category": "fyi",
-    "reason": "Lucas and Priyanka are updating Meera on status without requiring her action",
+    "reason": "Meera is only CC'd on updates about the ISO 20022 migration with no direct action required",
     "source": "ai"
   },
   {
     "label": "<179574014087.20420.7660829776875726993@larkfieldbank.example>",
     "subject": "Mandatory training due 30 Nov",
     "category": "waiting_on_me",
-    "reason": "HR requires Meera to complete the mandatory compliance training by 30 Nov",
+    "reason": "HR Learning needs Meera to complete the mandatory compliance training",
     "source": "ai"
   },
   {
@@ -87,21 +87,21 @@
     "label": "<179573954159.20420.11051821534425597296@larkfieldbank.example>",
     "subject": "Sev 1 defect: duplicate client records after KYC refresh",
     "category": "needs_decision",
-    "reason": "Ananya is asking Meera to choose between a workaround or delaying go-live",
+    "reason": "Ananya is awaiting Meera's decision on go\u2011live timing vs workaround",
     "source": "ai"
   },
   {
     "label": "<179574006190.20420.3565272951115270541@larkfieldbank.example>",
     "subject": "Penetration test scheduling",
     "category": "fyi",
-    "reason": "Meera is not addressed; the exchange is between Sam and Tom about scheduling",
+    "reason": "Conversation does not involve Meera; it's a scheduling update between Sam and Tom",
     "source": "ai"
   },
   {
     "label": "<179573979339.20420.14345523527362461612@larkfieldbank.example>",
     "subject": "Treasury Liquidity Dashboard: estimate concerns",
     "category": "waiting_on_me",
-    "reason": "Helen is awaiting Meera to deliver a revised estimate with rationale by 20\u202fNov",
+    "reason": "Helen Clarke is awaiting Meera to deliver a revised estimate with rationale by 20 November",
     "source": "ai"
   },
   {
@@ -143,7 +143,7 @@
     "label": "<179573996792.20420.996710517335595624@larkfieldbank.example>",
     "subject": "Performance test results: 380 TPS vs 500 target",
     "category": "needs_decision",
-    "reason": "Tom and Daniel are awaiting Meera's choice between a tuning sprint or phased delivery",
+    "reason": "Tom/Daniel need Meera to decide between a two\u2011week tuning sprint or a phased delivery approach",
     "source": "ai"
   },
   {
@@ -157,14 +157,14 @@
     "label": "<179573981382.20420.798588107035133160@larkfieldbank.example>",
     "subject": "Steering committee for Liquidity Dashboard",
     "category": "waiting_on_me",
-    "reason": "Daniel asked Meera to draft a full governance model for the Liquidity Dashboard after her return",
+    "reason": "Daniel is asking Meera to draft a full governance model for the Liquidity Dashboard upon her return",
     "source": "ai"
   },
   {
     "label": "<179573990382.20420.3798056438661253671@larkfieldbank.example>",
     "subject": "Core banking R14 slip: impact on ISO 20022",
-    "category": "fyi",
-    "reason": "Lucas and Daniel discuss the delay with Meera cc'd but no direct request for her action",
+    "category": "waiting_on_me",
+    "reason": "Daniel asked Meera to assess the R14 slip impact and include findings in the board report",
     "source": "ai"
   },
   {
@@ -213,14 +213,14 @@
     "label": "<179573963366.20420.5013510547819418858@larkfieldbank.example>",
     "subject": "CAB slot for Onboarding Portal go-live",
     "category": "waiting_on_me",
-    "reason": "Grace Liu is awaiting Meera's confirmation to commit to the CAB slot date",
+    "reason": "Grace Liu needs Meera to confirm the CAB slot for the Onboarding Portal go-live",
     "source": "ai"
   },
   {
     "label": "<179573954303.20420.6767586942204392207@larkfieldbank.example>",
     "subject": "Go-live readiness checklist for review",
     "category": "waiting_on_me",
-    "reason": "Ananya is waiting for Meera to review and approve the go\u2011live readiness checklist",
+    "reason": "Ananya needs Meera to review and approve the go\u2011live readiness checklist",
     "source": "ai"
   },
   {
@@ -241,14 +241,14 @@
     "label": "<179573984539.20420.6411800576029776379@larkfieldbank.example>",
     "subject": "Invitation: Planning workshop, Thu 19 Nov",
     "category": "waiting_on_me",
-    "reason": "Priyanka Bose is waiting for Meera to confirm attendance",
+    "reason": "Priyanka is waiting for Meera to confirm attendance at the planning workshop",
     "source": "ai"
   },
   {
     "label": "<179574010842.20420.5702950764533156108@larkfieldbank.example>",
     "subject": "Cash Management API: on track update",
     "category": "fyi",
-    "reason": "Meera is only CC'd on an update with no action required",
+    "reason": "Fatima and Tom are providing status updates with no action required from Meera",
     "source": "ai"
   },
   {
@@ -269,14 +269,14 @@
     "label": "<179574009181.20420.17854008646712603163@larkfieldbank.example>",
     "subject": "Approval needed: access request REQ-48213",
     "category": "waiting_on_me",
-    "reason": "IT Service Desk needs Meera's approval for access request REQ-48213",
+    "reason": "IT Service Desk is waiting for Meera to approve access request REQ-48213",
     "source": "ai"
   },
   {
     "label": "<179573973093.20420.17895645499697985836@larkfieldbank.example>",
     "subject": "Vendor demo: TradeLens AI document checker",
     "category": "waiting_on_me",
-    "reason": "Sofia is waiting for Meera to confirm whether she wants a summary or has questions about the vendor demo",
+    "reason": "Sofia is waiting for Meera to confirm whether she wants a summary or has specific questions",
     "source": "ai"
   }
 ]
