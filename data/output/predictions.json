@@ -38,14 +38,14 @@
     "label": "<179573956281.20420.9425463934647175625@larkfieldbank.example>",
     "subject": "Draft RACI: post-go-live support model",
     "category": "waiting_on_me",
-    "reason": "Priyanka and Vikram are awaiting Meera's confirmation/approval of the L1 ownership approach",
+    "reason": "Priyanka and Vikram are awaiting Meera's confirmation on the L1 ownership approach",
     "source": "ai"
   },
   {
     "label": "<179574004305.20420.4809133960242914218@larkfieldbank.example>",
     "subject": "Knowledge transfer plan for key vendor roles",
     "category": "left_open",
-    "reason": "Meera requested a knowledge\u2011transfer plan and the vendor has not yet delivered it",
+    "reason": "Meera requested a knowledge\u2011transfer plan that Fatima has not yet delivered",
     "source": "ai"
   },
   {
@@ -73,7 +73,7 @@
     "label": "<179574014087.20420.7660829776875726993@larkfieldbank.example>",
     "subject": "Mandatory training due 30 Nov",
     "category": "waiting_on_me",
-    "reason": "HR Learning needs Meera to complete the mandatory compliance training",
+    "reason": "HR requires Meera to complete the mandatory compliance training by 30 Nov",
     "source": "ai"
   },
   {
@@ -87,21 +87,21 @@
     "label": "<179573954159.20420.11051821534425597296@larkfieldbank.example>",
     "subject": "Sev 1 defect: duplicate client records after KYC refresh",
     "category": "needs_decision",
-    "reason": "Ananya is awaiting Meera's choice between workaround or full fix affecting go-live timeline",
+    "reason": "Ananya is asking Meera to choose between a workaround or delaying go-live",
     "source": "ai"
   },
   {
     "label": "<179574006190.20420.3565272951115270541@larkfieldbank.example>",
     "subject": "Penetration test scheduling",
     "category": "fyi",
-    "reason": "Conversation between Sam and Tom about scheduling a penetration test, no action required from Meera",
+    "reason": "Meera is not addressed; the exchange is between Sam and Tom about scheduling",
     "source": "ai"
   },
   {
     "label": "<179573979339.20420.14345523527362461612@larkfieldbank.example>",
     "subject": "Treasury Liquidity Dashboard: estimate concerns",
-    "category": "fyi",
-    "reason": "Meera is CC'd on the estimate discussion but no direct action is requested from her",
+    "category": "waiting_on_me",
+    "reason": "Helen is awaiting Meera to deliver a revised estimate with rationale by 20\u202fNov",
     "source": "ai"
   },
   {
@@ -143,14 +143,14 @@
     "label": "<179573996792.20420.996710517335595624@larkfieldbank.example>",
     "subject": "Performance test results: 380 TPS vs 500 target",
     "category": "needs_decision",
-    "reason": "Tom and Daniel are waiting for Meera to choose between a two\u2011week tuning sprint or a phased delivery approach",
+    "reason": "Tom and Daniel are awaiting Meera's choice between a tuning sprint or phased delivery",
     "source": "ai"
   },
   {
     "label": "<179573959996.20420.12135002761432322804@larkfieldbank.example>",
     "subject": "URGENT: Defect A-213 login page error",
     "category": "fyi",
-    "reason": "Meera was CC'd on updates about Defect A-213 but no direct request was made",
+    "reason": "Meera was CC'd on a defect resolution update and no direct action is requested",
     "source": "ai"
   },
   {
@@ -163,8 +163,8 @@
   {
     "label": "<179573990382.20420.3798056438661253671@larkfieldbank.example>",
     "subject": "Core banking R14 slip: impact on ISO 20022",
-    "category": "waiting_on_me",
-    "reason": "Daniel asked Meera to assess the R14 slip impact and include findings in the programme board report",
+    "category": "fyi",
+    "reason": "Lucas and Daniel discuss the delay with Meera cc'd but no direct request for her action",
     "source": "ai"
   },
   {
@@ -199,7 +199,7 @@
     "label": "<179574011806.20420.14836270129502621217@larkfieldbank.example>",
     "subject": "Monthly programme report due 18 Nov",
     "category": "waiting_on_me",
-    "reason": "Daniel Okafor is awaiting Meera to provide the updated RAG status for the five projects",
+    "reason": "Daniel needs Meera to provide the updated RAG status for the five projects",
     "source": "ai"
   },
   {
@@ -213,7 +213,7 @@
     "label": "<179573963366.20420.5013510547819418858@larkfieldbank.example>",
     "subject": "CAB slot for Onboarding Portal go-live",
     "category": "waiting_on_me",
-    "reason": "Grace Liu is awaiting Meera's confirmation of the CAB slot date",
+    "reason": "Grace Liu is awaiting Meera's confirmation to commit to the CAB slot date",
     "source": "ai"
   },
   {
@@ -248,7 +248,7 @@
     "label": "<179574010842.20420.5702950764533156108@larkfieldbank.example>",
     "subject": "Cash Management API: on track update",
     "category": "fyi",
-    "reason": "Meera was CC'd on an update with no direct action required",
+    "reason": "Meera is only CC'd on an update with no action required",
     "source": "ai"
   },
   {
@@ -269,7 +269,7 @@
     "label": "<179574009181.20420.17854008646712603163@larkfieldbank.example>",
     "subject": "Approval needed: access request REQ-48213",
     "category": "waiting_on_me",
-    "reason": "IT Service Desk is waiting for Meera to approve access request REQ-48213",
+    "reason": "IT Service Desk needs Meera's approval for access request REQ-48213",
     "source": "ai"
   },
   {
