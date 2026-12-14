@@ -1,19 +1,19 @@
-Inbox catch-up
-
+**Inbox catch-up
+**
 An MVP that sorts a post-leave inbox into what needs you first: decisions only you can make, people waiting on you, loops you left open, and everything that can wait.
 
 Built end to end in Python on a synthetic inbox, with a hand-labelled answer key so every change could be measured.
 
-Result: it surfaced 20 of the 21 conversations that needed action, with exact-category accuracy of 72.5% (29 of 40). Rules handled 8 conversations with no errors; an LLM handled the other 32.
+**Result**: it surfaced **20** of the **21 **conversations that needed action, with exact-category accuracy of **72.5% (29 of 40)**. Rules handled 8 conversations with no errors; an LLM handled the other 32.
 
-The problem
+**The problem**
 
 After two weeks away, the hard part isn't reading the backlog. It's working out which conversations are blocked on you, which need a call only you can make, and which you started and never closed. Date, sender and "unread" don't answer that. It depends on who asked whom for what, and whether it was resolved.
 
-User: a programme manager returning from leave, judged at 08:00 on her first morning back.
-Job to be done: "Tell me what needs me today, and why, so I can act on it before my first meeting."
+**User:** a programme manager returning from leave, judged at 08:00 on her first morning back.
+**Job to be done:** "Tell me what needs me today, and why, so I can act on it before my first meeting."
 
-How I scoped the MVP
+**How I scoped the MVP**
 In scope	Out of scope for v1
 One mailbox, 119 emails, 40 conversations	Live mailbox integration
 Four categories with written tests	Priority ranking within a category
@@ -25,8 +25,8 @@ The data is synthetic: a fictional programme manager at a fictional bank, with f
 
 Success measure, defined before building: accuracy against an answer key I labelled by hand, reported overall, by source (rules vs AI) and by category. Errors are not equal for this user: missing something that needs her is worse than flagging something that didn't. So I also track how many action items were surfaced at all.
 
-The categories
-Category	Test
+**The categories**
+**Category	Test**
 needs_decision	A real choice affecting scope, budget, staffing, timeline or approach that only she can make
 waiting_on_me	A named person needs her reply, review, sign-off or confirmation to proceed
 left_open	She started it before leave and it hasn't concluded
@@ -90,12 +90,12 @@ needs_decision	4 of 7
 left_open	3 of 5
 fyi	14 of 19
 
-Where it goes wrong:
+**Where it goes wrong:**
 
 Reminders, invitations and real approvals all read as "someone is waiting". 9 of the 11 misses were predicted waiting_on_me.
 Her own open loops are the hardest case. When she starts a thread and others reply without resolving it, the model reads the replies as new requests.
 Some misses are label ambiguity. "Which scope option should I estimate?" is both a choice and a colleague blocked on her. The model's reading is defensible; I kept my label.
-Limitations
+**Limitations**
 Small, synthetic test set: 40 conversations, labelled by one person.
 The prompt was refined on the same 40 conversations it is scored on, so 72.5% is likely optimistic for unseen mail.
 Results vary slightly between identical runs, even at temperature 0: one conversation changed category between two runs of the same code and prompt.
